@@ -504,9 +504,129 @@ h4.mini { font-size:.7rem; font-weight:500; letter-spacing:.2em; text-transform:
 /* equal gaps on the first author row: Antonio (5th) must not widen column 2 */
 .authors li:nth-child(n+4) { width:0; white-space:nowrap; }
 
+
+/* ===================================================================
+   WEB READING LAYOUT (screen only; print/PDF untouched)
+   - full-bleed sections keep their backgrounds, but their content sits
+     on the same centered column as the article text
+   - fixed contents rail on the left on wide screens, drawer on small ones
+   =================================================================== */
+@media screen {
+  html { scroll-behavior:smooth; }
+  [id] { scroll-margin-top:1.5rem; }
+  .closing .inner { max-width:43rem; }
+}
+@media screen and (min-width:900px) {
+  .cover, .opener, .back {
+    padding-left:max(2.4rem, calc((100% - 46rem) / 2 + 1.5rem));
+    padding-right:max(2.4rem, calc((100% - 46rem) / 2 + 1.5rem));
+  }
+}
+
+.side-toc { display:none; }
+.toc-toggle { display:none; }
+@media screen {
+  .side-toc {
+    display:flex; flex-direction:column; position:fixed; z-index:50; top:0; bottom:0; left:0;
+    width:17rem; padding:1.6rem 1.4rem 1.4rem; background:#fff; border-right:1px solid var(--ink-200);
+    overflow-y:auto; overscroll-behavior:contain; font-size:.8rem; line-height:1.35;
+    transition:transform .25s ease, visibility .25s;
+  }
+  .side-toc .brand { display:block; border:0; margin-bottom:1.6rem; }
+  .side-toc .brand img { width:8.5rem; }
+  .side-toc .title { font-family:var(--font-display); font-size:1.35rem; line-height:1.08; letter-spacing:-.01em; color:var(--ink-900); margin:0 0 .3rem; }
+  .side-toc .title em { color:var(--teal-800); }
+  .side-toc .by { color:var(--ink-500); font-size:.72rem; margin:0 0 1.2rem; }
+  .side-toc ol { border-top:1px solid var(--ink-200); padding-top:.4rem; }
+  .side-toc a { display:grid; grid-template-columns:1.7rem 1fr; gap:.2rem; padding:.36rem .5rem .36rem 0; border:0; color:var(--ink-600); border-left:2px solid transparent; margin-left:-.7rem; padding-left:.55rem; border-radius:0 6px 6px 0; }
+  .side-toc a:hover { color:var(--ink-900); background:var(--ink-050); }
+  .side-toc .n { font-size:.6rem; font-weight:500; letter-spacing:.12em; color:var(--teal-900); padding-top:.12rem; }
+  .side-toc li.part a { font-family:var(--font-display); font-size:1.12rem; line-height:1.15; color:var(--ink-900); margin-top:.7rem; }
+  .side-toc li.part .n { font-family:var(--font-sans); padding-top:.3rem; }
+  .side-toc li.sub a { padding-top:.22rem; padding-bottom:.22rem; font-size:.74rem; }
+  .side-toc li.end a { margin-top:.7rem; }
+  .side-toc a.active { color:var(--ink-900); background:var(--teal-050); border-left-color:var(--teal-800); }
+  .side-toc a.active .n { color:var(--teal-800); }
+  .side-toc .foot { margin-top:auto; padding-top:1.4rem; display:flex; flex-direction:column; gap:.5rem; }
+  .side-toc .foot a { display:inline-flex; grid-template-columns:none; margin:0; padding:.5rem .9rem; border:1px solid var(--ink-300); border-radius:999px; color:var(--ink-800); justify-content:center; font-size:.74rem; }
+  .side-toc .foot a:hover { background:var(--ink-900); color:#fff; border-color:var(--ink-900); }
+  .side-toc .progress { position:absolute; left:0; top:0; height:3px; width:0; background:var(--teal-700); }
+}
+/* wide screens: rail is always there, page shifts right */
+@media screen and (min-width:1180px) {
+  body { padding-left:17rem; }
+}
+/* narrower screens: rail becomes a drawer behind a floating button */
+@media screen and (max-width:1179.98px) {
+  .side-toc { transform:translateX(-100%); visibility:hidden; box-shadow:0 0 40px rgba(15,15,15,.18); width:min(19rem, 86vw); }
+  body.toc-open .side-toc { transform:none; visibility:visible; }
+  .toc-scrim { position:fixed; inset:0; z-index:40; background:rgba(15,15,15,.35); opacity:0; pointer-events:none; transition:opacity .25s; }
+  body.toc-open .toc-scrim { opacity:1; pointer-events:auto; }
+  .toc-toggle {
+    display:inline-flex; align-items:center; gap:.5rem; position:fixed; z-index:45; left:1rem; bottom:1rem;
+    padding:.62rem 1rem; border:1px solid rgba(15,15,15,.2); border-radius:999px; background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px); box-shadow:0 6px 20px rgba(15,15,15,.12);
+    font:400 .78rem/1 var(--font-sans); color:var(--ink-900); cursor:pointer;
+  }
+  .toc-toggle .bars { width:.9rem; height:.6rem; border-top:1.5px solid currentColor; border-bottom:1.5px solid currentColor; position:relative; }
+  .toc-toggle .bars::after { content:""; position:absolute; left:0; right:0; top:50%; border-top:1.5px solid currentColor; transform:translateY(-50%); }
+}
+@media print { .side-toc, .toc-toggle, .toc-scrim { display:none !important; } }
+
+/* cover author names link to their profiles */
+.authors li a { color:inherit; border:0; }
+.authors li a:hover { color:var(--teal-800); }
+
+/* ------------------------------------------------------- about the authors */
+.people { padding-top:3.5rem; padding-bottom:4rem; }
+.people .list { margin-top:1.6rem; border-top:1px solid var(--ink-200); }
+.person { display:grid; grid-template-columns:5.5rem 1fr; gap:1.4rem; padding:1.6rem 0; border-bottom:1px solid var(--ink-200); break-inside:avoid; }
+.person .ph { width:5.5rem; height:5.5rem; border-radius:50%; overflow:hidden; background:var(--teal-100); display:grid; place-items:center; font-family:var(--font-display); font-size:1.9rem; color:var(--teal-900); }
+.person .ph img { width:100%; height:100%; object-fit:cover; }
+.person h3 { font-family:var(--font-display); font-weight:400; font-size:1.7rem; line-height:1.1; letter-spacing:-.012em; color:var(--ink-900); margin:0; }
+.person .role { font-size:.82rem; color:var(--teal-900); margin:.25rem 0 .7rem; }
+.person p { font-size:.95rem; line-height:1.6; }
+.person .li { display:inline-flex; align-items:center; gap:.45rem; font-size:.8rem; border:0; color:var(--ink-800); }
+.person .li svg { width:1rem; height:1rem; fill:#0A66C2; }
+.person .li:hover { color:var(--teal-800); }
+@media (max-width:640px) { .person { grid-template-columns:1fr; gap:.8rem; } .person .ph { width:4.5rem; height:4.5rem; } }
+@media print { .people { break-before:page; padding:0; } .person .li { display:none; } }
 </style>
 </head>
 <body>
+<a class="toc-toggle" href="#contents-rail" aria-controls="contents-rail" aria-expanded="false"><span class="bars" aria-hidden="true"></span>Contents</a>
+<div class="toc-scrim" aria-hidden="true"></div>
+<nav class="side-toc" id="contents-rail" aria-label="Article contents">
+  <span class="progress" aria-hidden="true"></span>
+  <a class="brand" href="https://coherence.tv/"><img src="assets/Logo.png" alt="The Coherence Company"></a>
+  <p class="title">Mapping the <em>Coherence Journey</em></p>
+  <p class="by">November 2025 · five authors</p>
+  <ol>
+    <li class="sub"><a href="#top"><span class="n"></span><span>Cover</span></a></li>
+    <li class="part"><a href="#p1"><span class="n">1</span><span>Why we need coherence</span></a></li>
+    <li><a href="#s1"><span class="n">01</span><span>The strange difficulty of doing things together</span></a></li>
+    <li><a href="#s2"><span class="n">02</span><span>Why the world needs it - and why now</span></a></li>
+    <li><a href="#s3"><span class="n">03</span><span>A working definition</span></a></li>
+    <li class="part"><a href="#p2"><span class="n">2</span><span>Mapping the Coherence Journey</span></a></li>
+    <li><a href="#s4"><span class="n">04</span><span>A map to collaboration intelligence</span></a></li>
+    <li class="sub"><a href="#st1"><span class="n"></span><span>Stage 1 · Discover</span></a></li>
+    <li class="sub"><a href="#st2"><span class="n"></span><span>Stage 2 · Connect</span></a></li>
+    <li class="sub"><a href="#st3"><span class="n"></span><span>Stage 3 · Converge</span></a></li>
+    <li class="sub"><a href="#st4"><span class="n"></span><span>Stage 4 · Seed</span></a></li>
+    <li class="sub"><a href="#st5"><span class="n"></span><span>Stage 5 · Build</span></a></li>
+    <li><a href="#s5"><span class="n">05</span><span>A trust-building journey</span></a></li>
+    <li class="part"><a href="#p3"><span class="n">3</span><span>The Coherence Journey as a practice</span></a></li>
+    <li><a href="#s6"><span class="n">06</span><span>What makes Coherence useful</span></a></li>
+    <li><a href="#uc"><span class="n">→</span><span>Immediate use cases</span></a></li>
+    <li><a href="#call"><span class="n">→</span><span>A gentle call &amp; an open question</span></a></li>
+    <li class="end"><a href="#gl"><span class="n"></span><span>Glossary</span></a></li>
+    <li hidden><a href="#authors"><span class="n"></span><span>About the authors</span></a></li>
+  </ol>
+  <div class="foot">
+    <a href="https://coherence.tv/assets/Mapping-the-Coherence-Journey.pdf" download>Download PDF ↓</a>
+    <a href="https://coherence.tv/start.html">Start a conversation ↗</a>
+  </div>
+</nav>
 
 <!-- ================================================================ COVER -->
 <header class="cover" id="top">
@@ -526,7 +646,7 @@ h4.mini { font-size:.7rem; font-weight:500; letter-spacing:.2em; text-transform:
     </div>
     <div class="authors">
       <div class="overline">Written by</div>
-      <ul><li>Victor Vorski</li><li>Pavel Luksha</li><li>Christine Francis</li><li>Andrew Alan</li><li>Antonio Chanoca</li></ul>
+      <ul><li data-profile="victor-vorski">Victor Vorski</li><li data-profile="pavel-luksha">Pavel Luksha</li><li data-profile="christine-francis">Christine Francis</li><li data-profile="andrew-alan">Andrew Alan</li><li data-profile="antonio-chanoca">Antonio Chanoca</li></ul>
       <p class="date">November 2025</p>
     </div>
   </div>
@@ -911,6 +1031,59 @@ h4.mini { font-size:.7rem; font-weight:500; letter-spacing:.2em; text-transform:
 
 </article>
 
+<!-- ============================================================ AUTHORS -->
+<section class="col people" id="authors" hidden>
+  <header class="sec-head"><div class="overline teal">Written by</div>
+  <h2>About <em>the authors</em></h2></header>
+  <div class="list">
+    <div class="person" id="victor-vorski">
+      <div class="ph" aria-hidden="true">VV</div>
+      <div>
+        <h3>Victor Vorski</h3>
+        <div class="role">TODO: role, organization</div>
+        <p>TODO: two or three sentences about Victor.</p>
+        <a class="li" href="TODO-linkedin-victor-vorski" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Victor Vorski on LinkedIn</a>
+      </div>
+    </div>
+    <div class="person" id="pavel-luksha">
+      <div class="ph" aria-hidden="true">PL</div>
+      <div>
+        <h3>Pavel Luksha</h3>
+        <div class="role">TODO: role, organization</div>
+        <p>TODO: two or three sentences about Pavel.</p>
+        <a class="li" href="TODO-linkedin-pavel-luksha" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Pavel Luksha on LinkedIn</a>
+      </div>
+    </div>
+    <div class="person" id="christine-francis">
+      <div class="ph" aria-hidden="true">CF</div>
+      <div>
+        <h3>Christine Francis</h3>
+        <div class="role">TODO: role, organization</div>
+        <p>TODO: two or three sentences about Christine.</p>
+        <a class="li" href="TODO-linkedin-christine-francis" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Christine Francis on LinkedIn</a>
+      </div>
+    </div>
+    <div class="person" id="andrew-alan">
+      <div class="ph" aria-hidden="true">AA</div>
+      <div>
+        <h3>Andrew Alan</h3>
+        <div class="role">TODO: role, organization</div>
+        <p>TODO: two or three sentences about Andrew.</p>
+        <a class="li" href="TODO-linkedin-andrew-alan" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Andrew Alan on LinkedIn</a>
+      </div>
+    </div>
+    <div class="person" id="antonio-chanoca">
+      <div class="ph" aria-hidden="true">AC</div>
+      <div>
+        <h3>Antonio Chanoca</h3>
+        <div class="role">TODO: role, organization</div>
+        <p>TODO: two or three sentences about Antonio.</p>
+        <a class="li" href="TODO-linkedin-antonio-chanoca" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>Antonio Chanoca on LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============================================================ BACK PAGE -->
 <footer class="back">
   <div class="calli" aria-hidden="true"></div>
@@ -936,5 +1109,50 @@ h4.mini { font-size:.7rem; font-weight:500; letter-spacing:.2em; text-transform:
   </div>
 </footer>
 
+<script>
+(function () {
+  var nav = document.getElementById('contents-rail');
+  var toggle = document.querySelector('.toc-toggle');
+  var scrim = document.querySelector('.toc-scrim');
+  var bar = nav.querySelector('.progress');
+  var links = Array.prototype.slice.call(nav.querySelectorAll('ol a'));
+  var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+
+  function setOpen(open) {
+    document.body.classList.toggle('toc-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  toggle.addEventListener('click', function (e) { e.preventDefault(); setOpen(!document.body.classList.contains('toc-open')); });
+  scrim.addEventListener('click', function () { setOpen(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  links.forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+
+  var current = -1, ticking = false;
+  function update() {
+    ticking = false;
+    var line = window.innerHeight * 0.3, idx = 0;
+    for (var i = 0; i < targets.length; i++) {
+      if (targets[i] && targets[i].getBoundingClientRect().top <= line) idx = i;
+    }
+    if (idx !== current) {
+      if (current >= 0) links[current].classList.remove('active');
+      links[idx].classList.add('active');
+      links[idx].setAttribute('aria-current', 'true');
+      if (current >= 0) links[current].removeAttribute('aria-current');
+      current = idx;
+      var r = links[idx].getBoundingClientRect(), nr = nav.getBoundingClientRect();
+      if (r.top < nr.top + 80 || r.bottom > nr.bottom - 120) {
+        nav.scrollTop += r.top - nr.top - nr.height / 3;
+      }
+    }
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (max > 0 ? Math.min(100, window.scrollY / max * 100) : 0) + '%';
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
 </body>
 </html>

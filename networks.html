@@ -23,10 +23,11 @@
 
   <style>
     /* Page-specific styles. Everything else comes from site/styles.css. */
-    a.btn, .nav a, .footer a { border-bottom: none; text-decoration: none; }
+    a.btn, .nav a, .footer a { text-decoration: none; }
+    .nav a, .footer a { border-bottom: none; }
     .btn .arrow { font-size: 16px; line-height: 1; }
 
-    .section { padding: 112px 0; }
+    .section { padding: 96px 0; }
     .hero-light .page-hero-sub { max-width: 680px; }
 
     /* Problem cards */
@@ -193,7 +194,8 @@
     .net .n-lead { fill: var(--teal-800); }
 
     /* ---- agent card with phone mockup ---- */
-    .how-agent { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; }
+    .how-agent { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: start; }
+    .how-agent .how-list { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border-2); }
     .how-agent ~ .how-part { grid-column: 1 / -1; }
     .phone-fig { margin: 0; }
     .phone { width: 300px; border-radius: 34px; padding: 10px; background: var(--ink-900); box-shadow: 0 24px 60px rgba(21,109,109,.22); }
@@ -355,6 +357,12 @@
             <h3>The follow-up happens.</h3>
             <p>An agent is a piece of AI software that does a defined job for you, under your direction.</p>
             <p>Ours invite your members, pair them for conversations, and keep them connected afterwards with personal updates and introductions, in the channels they already use, such as WhatsApp and Telegram. We build and tune them for your network.</p>
+            <ul class="how-list">
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Invites</strong> each member and asks a few short questions.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Pairs</strong> members for conversations, with your team's check.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Introduces</strong> people who should meet, with a reason why.</span></li>
+              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Follows up</strong> with personal updates, so nothing gets lost.</span></li>
+            </ul>
           </div>
           <figure class="phone-fig">
             <div class="phone" role="img" aria-label="Example chat: the network's agent tells Ana that Lena wants to test the idea she mentioned, offers an introduction, Ana says yes, and the agent confirms it has introduced them.">
