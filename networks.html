@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For networks and ecosystems · The Coherence Company</title>
+  <meta name="description" content="The Coherence Conversation, agents for ecosystem building, and the consulting around them. For the people who run business networks, ecosystems, impact networks and their gatherings.">
+  <!-- Internal review: not linked from the menus, kept out of search engines until approved. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://coherence.tv/networks">
+  <link rel="icon" type="image/png" href="assets/Logo-square.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coherence.tv/networks">
+  <meta property="og:site_name" content="The Coherence Company">
+  <meta property="og:title" content="For networks and ecosystems · The Coherence Company">
+  <meta property="og:description" content="A network whose members find the people they should work with and start things together, without the founders as the switchboard.">
+  <meta property="og:image" content="https://coherence.tv/assets/social/og-default.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lexend:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="site/styles.css">
+
+  <style>
+    /* Page-specific styles. Everything else comes from site/styles.css. */
+    a.btn, .nav a, .footer a { border-bottom: none; text-decoration: none; }
+    .btn .arrow { font-size: 16px; line-height: 1; }
+
+    .section { padding: 112px 0; }
+    .hero-light .page-hero-sub { max-width: 680px; }
+
+    /* Problem cards */
+    .problem-grid .grid-card-num { position: static; display: block; margin-bottom: 20px; color: var(--teal-800); }
+    .grid-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; color: var(--ink-900); margin: 0 0 14px; }
+    .grid-card p { font-size: 16px; color: var(--ink-600); margin: 0; line-height: 1.6; }
+
+    /* Before / after */
+    .shift { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; position: relative; z-index: 2; }
+    .shift-col { border: 1px solid var(--border-1); border-radius: 18px; padding: 32px; background: #fff; }
+    .shift-col.after { border-color: var(--teal-200); background: var(--teal-050); }
+    .shift-label { font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-500); margin: 0 0 18px; }
+    .shift-col.after .shift-label { color: var(--teal-900); }
+    .shift ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+    .shift li { position: relative; padding-left: 20px; font-size: 16px; line-height: 1.5; color: var(--ink-700); }
+    .shift li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 999px; background: var(--ink-300); }
+    .shift-col.after li::before { background: var(--teal-700); }
+
+    /* How: the conversation at the heart, two supporting parts */
+    .how { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; position: relative; z-index: 2; }
+    .how-heart { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px;
+      border: 1px solid var(--teal-200); border-radius: 18px; padding: 44px;
+      background: linear-gradient(180deg, var(--teal-050), #fff); }
+    .how-part { border: 1px solid var(--border-1); border-radius: 18px; padding: 36px 32px; background: #fff; }
+    .how-tag { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--teal-900); background: #fff; border: 1px solid var(--teal-200); border-radius: 999px; padding: 6px 12px; margin-bottom: 20px; }
+    .how-part .how-tag { background: var(--teal-050); border-color: transparent; }
+    .how h3 { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1.1; letter-spacing: -0.015em; color: var(--ink-900); margin: 0 0 16px; }
+    .how-part h3 { font-size: 28px; }
+    .how h3 em { font-style: italic; color: var(--teal-800); }
+    .how p { font-size: 16px; line-height: 1.65; color: var(--ink-700); margin: 0 0 14px; }
+    .how p:last-child { margin-bottom: 0; }
+    .how-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; align-self: center; }
+    .how-list li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; font-size: 15.5px; line-height: 1.5; color: var(--ink-700); }
+    .how-list .tick { width: 24px; height: 24px; border-radius: 999px; background: #fff; border: 1px solid var(--teal-200);
+      color: var(--teal-800); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+    .how-list strong { font-weight: 500; color: var(--ink-900); }
+
+    /* Workshop */
+    .workshop { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; position: relative; z-index: 2; }
+    .workshop .section-title { margin-bottom: 24px; }
+    .workshop-box { border: 1px solid var(--border-1); border-radius: 18px; padding: 36px; background: #fff; }
+    .workshop-box h3 { font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal-900); margin: 0 0 20px; }
+    .workshop-box ol { margin: 0 0 28px; padding: 0; list-style: none; counter-reset: w; display: flex; flex-direction: column; gap: 16px; }
+    .workshop-box li { counter-increment: w; display: grid; grid-template-columns: 36px 1fr; gap: 8px; font-size: 16px; line-height: 1.5; color: var(--ink-700); }
+    .workshop-box li::before { content: "0" counter(w); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: var(--teal-800); padding-top: 3px; }
+
+    /* Packages comparison */
+    .packages { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(5, auto); column-gap: 20px; position: relative; z-index: 2; }
+    .pkg { grid-row: span 5; display: grid; grid-template-rows: subgrid; row-gap: 0;
+      border: 1px solid var(--border-1); border-radius: 18px; background: #fff; overflow: hidden; }
+    .pkg.featured { border-color: var(--teal-200); }
+    .pkg-head { padding: 32px 30px 24px; border-bottom: 1px solid var(--border-2); }
+    .pkg.featured .pkg-head { background: var(--teal-050); }
+    .pkg-size { font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal-900); margin: 0 0 10px; }
+    .pkg-name { font-family: var(--font-display); font-weight: 400; font-size: 34px; line-height: 1.05; letter-spacing: -0.015em; color: var(--ink-900); margin: 0 0 12px; }
+    .pkg-sum { font-size: 15.5px; line-height: 1.55; color: var(--ink-700); margin: 0; }
+    .pkg-row { padding: 18px 30px; border-bottom: 1px solid var(--border-2); }
+    .pkg-row:last-child { border-bottom: none; padding-bottom: 30px; }
+    .pkg-label { font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-500); margin: 0 0 6px; }
+    .pkg-val { font-size: 15px; line-height: 1.5; color: var(--ink-800); margin: 0; }
+    .pkg-val .yes { color: var(--teal-800); font-weight: 500; }
+    .pkg-note { margin-top: 28px; display: flex; gap: 14px; align-items: flex-start; padding: 22px 26px; border-radius: 14px;
+      background: var(--teal-050); border: 1px solid var(--teal-200); font-size: 16px; line-height: 1.55; color: var(--ink-800); position: relative; z-index: 2; }
+    .pkg-note .tick { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 999px; background: #fff; color: var(--teal-800);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 12px; border: 1px solid var(--teal-200); margin-top: 1px; }
+
+    /* Journey (static version of the site's track) */
+    .journey-track { margin-top: 72px; }
+    .journey-step { cursor: default; }
+    .journey-current { font-size: 14px; color: var(--ink-600); min-height: 0; max-width: 22ch; }
+
+    /* Contact */
+    .contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; position: relative; z-index: 2; }
+    .contact .section-title { margin-bottom: 24px; }
+    .contact-options { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+    .contact-option { border: 1px solid var(--border-1); border-radius: 14px; padding: 22px 24px; background: #fff; }
+    .contact-option h3 { font-size: 17px; font-weight: 500; color: var(--ink-900); margin: 0 0 6px; }
+    .contact-option p { font-size: 15px; line-height: 1.55; color: var(--ink-600); margin: 0; }
+    .contact-form { border: 1px solid var(--border-1); border-radius: 18px; padding: 36px; background: #fff; }
+    .contact-form .field input, .contact-form .field textarea, .contact-form .field select { width: 100%; }
+    .contact-form .btn { margin-top: 8px; }
+    .form-done { display: none; padding: 22px 24px; border-radius: 14px; background: var(--teal-050); border: 1px solid var(--teal-200); color: var(--ink-800); font-size: 16px; line-height: 1.55; }
+    .contact-form.sent form { display: none; }
+    .contact-form.sent .form-done { display: block; }
+
+    /* Footer layout (four columns on the main site) */
+    .footer-inner { grid-template-columns: 1.5fr 1fr 1fr 1fr; }
+
+    /* Tablet and phone */
+    @media (max-width: 960px) {
+      .section { padding: 72px 0; }
+      .shift, .how, .how-heart, .workshop, .contact { grid-template-columns: 1fr; }
+      .how-heart { gap: 28px; padding: 32px 28px; }
+      .workshop, .contact { gap: 40px; }
+      .packages { grid-template-columns: 1fr; grid-template-rows: none; row-gap: 20px; }
+      .pkg { grid-row: auto; grid-template-rows: none; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 720px) {
+      .nav { padding: 12px 20px !important; }
+      .nav-links .nav-item { display: none; }
+      .nav-brand-tag { display: none; }
+      .nav-logo { height: 38px; }
+      .page-hero { padding: 64px 0 72px; }
+      .page-hero h1 { font-size: 40px; }
+      .section-title { font-size: 34px; }
+      .cta-band-title { font-size: 34px; }
+      .how h3 { font-size: 28px; }
+      .pkg-name { font-size: 30px; }
+      .container, .container-narrow { padding: 0 20px; }
+      .contact-form, .workshop-box { padding: 26px 22px; }
+      .footer-bottom { flex-direction: column; gap: 8px; align-items: flex-start; }
+      .calli { display: none; }
+      .journey-num { margin-bottom: 14px; }
+      .journey-track { gap: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-brand" href="index.html">
+    <img src="assets/Logo.png" class="nav-logo" alt="The Coherence Company" height="46">
+    <span class="nav-brand-tag">Humans &amp; AI<br>Wiser Together</span>
+  </a>
+  <div class="nav-links">
+    <div class="nav-item"><a class="nav-link" href="about.html">About</a></div>
+    <div class="nav-item"><a class="nav-link" href="vision.html">Vision</a></div>
+    <div class="nav-item"><a class="nav-link" href="conversations.html">Coherence Conversations</a></div>
+    <div class="nav-item"><a class="nav-link" href="iris.html">IRIS</a></div>
+    <div class="nav-item">
+      <a class="nav-link has-sub" href="who-for.html">Who Is This For?<span class="nav-chevron" aria-hidden="true">›</span></a>
+      <div class="nav-dropdown">
+        <a class="nav-dropdown-link" href="who-for.html">Overview</a>
+        <a class="nav-dropdown-link" href="who-for-events.html">Events</a>
+        <a class="nav-dropdown-link" href="who-for-companies.html">Organizations</a>
+        <a class="nav-dropdown-link" href="who-for-networks.html">Ecosystems</a>
+        <a class="nav-dropdown-link" href="who-for-civic.html">Civics</a>
+      </div>
+    </div>
+    <a class="btn btn-primary btn-sm nav-cta" href="join.html">Join Us</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- Hero -->
+  <section class="page-hero hero-light">
+    <div class="calli in-gradient" style="background-image:url('assets/backgrounds/calligraphy-30.jpg');width:820px;height:820px;right:-160px;top:0" aria-hidden="true"></div>
+    <div class="container">
+      <div class="eyebrow">For networks and ecosystems</div>
+      <h1>Your members joined. <em>Now help them find each other.</em></h1>
+      <p class="page-hero-sub">The Coherence Conversation, agents for ecosystem building, and the consulting around them. For the people who run business networks, ecosystems, impact networks and the gatherings around them.</p>
+      <div class="page-hero-ctas">
+        <a class="btn btn-primary btn-lg" href="#contact">Book the workshop <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-secondary btn-lg" href="#packages">See the packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. The problem -->
+  <section class="section section-white" id="problem">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">The problem</div>
+        <h2 class="section-title">Members join. <em>Then they drift.</em></h2>
+        <p class="section-dek">You built a network of good people. Most of them never meet the people they should work with.</p>
+      </div>
+      <div class="card-grid cols-3 problem-grid">
+        <article class="grid-card">
+          <span class="grid-card-num">01</span>
+          <h3>Members join and don't activate.</h3>
+          <p>People sign up and stay loosely connected. They don't know who else is in the network, or what they can build together.</p>
+        </article>
+        <article class="grid-card">
+          <span class="grid-card-num">02</span>
+          <h3>Events run on luck.</h3>
+          <p>You catch up with old friends and meet a few new people by chance. Then everyone goes home, and the follow-up gets lost.</p>
+        </article>
+        <article class="grid-card">
+          <span class="grid-card-num">03</span>
+          <h3>Everything runs through you.</h3>
+          <p>Every introduction, invitation and next step waits on the founders' time. The network moves only as fast as a few calendars.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. What changes -->
+  <section class="section section-teal" id="change">
+    <div class="calli v-edge-right subtle" style="background-image:url('assets/backgrounds/calligraphy-24.jpg')" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">What changes</div>
+        <h2 class="section-title">Members find each other <em>and start things together.</em></h2>
+        <p class="section-dek">Your members know who is in the network and what each person brings. They meet on purpose, follow up, and start projects with each other. You stop being the switchboard and get back to leading.</p>
+      </div>
+      <div class="shift">
+        <div class="shift-col">
+          <p class="shift-label">Today</p>
+          <ul>
+            <li>Members pay, join and wait for something to happen.</li>
+            <li>Good meetings happen by luck.</li>
+            <li>Follow-up depends on who remembers.</li>
+            <li>The founders make every introduction.</li>
+          </ul>
+        </div>
+        <div class="shift-col after">
+          <p class="shift-label">With us</p>
+          <ul>
+            <li>Members know what the others know, need and offer.</li>
+            <li>The right people meet, one to one, on purpose.</li>
+            <li>Follow-up happens, without you chasing it.</li>
+            <li>The network connects itself. You lead it.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. How -->
+  <section class="section section-white" id="how">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">How we do it</div>
+        <h2 class="section-title">Three parts, <em>with the conversation at the heart.</em></h2>
+      </div>
+      <div class="how">
+        <article class="how-heart">
+          <div>
+            <span class="how-tag">At the heart · The Coherence Conversation</span>
+            <h3>People meet one to one, <em>on the same questions.</em></h3>
+            <p>Members meet in pairs, online or in person, and talk through the same set of questions. Two people, full attention, a good question.</p>
+            <p>It is how we make sense of a network. And it scales: start with your team and immediate stakeholders, then open it to the whole network.</p>
+          </div>
+          <ul class="how-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>What your members know, need and offer,</strong> in their own words.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>Who should meet whom,</strong> and why.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>The themes</strong> your network shares, to shape your strategy.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>Checked by people</strong> before anyone acts on it.</span></li>
+          </ul>
+        </article>
+        <article class="how-part">
+          <span class="how-tag">Agents for ecosystem building</span>
+          <h3>The follow-up happens.</h3>
+          <p>An agent is a piece of AI software that does a defined job for you, under your direction.</p>
+          <p>Ours invite your members, pair them for conversations, and keep them connected afterwards with personal updates and introductions, in the channels they already use, such as WhatsApp and Telegram. We build and tune them for your network.</p>
+        </article>
+        <article class="how-part">
+          <span class="how-tag">Consulting</span>
+          <h3>Designed and run with you.</h3>
+          <p>Every network is different, so we design the conversations and the agents for yours. We build in stages, review each one with you, and run it with you for as long as you need us.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The way in -->
+  <section class="section section-off" id="workshop">
+    <div class="container">
+      <div class="workshop">
+        <div>
+          <div class="eyebrow">The way in</div>
+          <h2 class="section-title">Start with <em>one workshop.</em></h2>
+          <p class="section-dek">A standard workshop at a fixed price. You will find out what agents and a Coherence Conversation will do for your network, and which package fits your needs and your budget.</p>
+        </div>
+        <div class="workshop-box">
+          <h3>You leave with</h3>
+          <ol>
+            <li>A clear picture of where your network stands today.</li>
+            <li>What a Coherence Conversation and agents will do for it.</li>
+            <li>The package that fits your needs and your budget, and the next step.</li>
+          </ol>
+          <a class="btn btn-primary btn-lg" href="#contact">Book the workshop <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Packages -->
+  <section class="section section-white" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Three packages</div>
+        <h2 class="section-title">Choose how much <em>we carry with you.</em></h2>
+        <p class="section-dek">From agents that support your own team, to a network we run for you while we train your staff.</p>
+      </div>
+      <div class="packages">
+        <article class="pkg">
+          <div class="pkg-head">
+            <p class="pkg-size">Small</p>
+            <h3 class="pkg-name">AI-supported</h3>
+            <p class="pkg-sum">The agents support you. We help you plan and check in now and then.</p>
+          </div>
+          <div class="pkg-row"><p class="pkg-label">Who runs the work</p><p class="pkg-val">You, with the agents</p></div>
+          <div class="pkg-row"><p class="pkg-label">Time with us</p><p class="pkg-val">Planning, and check-ins now and then</p></div>
+          <div class="pkg-row"><p class="pkg-label">Facilitation, invitations, communications</p><p class="pkg-val">Your team, supported by the agents</p></div>
+          <div class="pkg-row"><p class="pkg-label">Coherence Conversation</p><p class="pkg-val"><span class="yes">✓ Included,</span> sized to your network</p></div>
+        </article>
+        <article class="pkg featured">
+          <div class="pkg-head">
+            <p class="pkg-size">Medium</p>
+            <h3 class="pkg-name">Ongoing support</h3>
+            <p class="pkg-sum">We work alongside you, with strategy sessions and regular check-ins.</p>
+          </div>
+          <div class="pkg-row"><p class="pkg-label">Who runs the work</p><p class="pkg-val">You, with us alongside</p></div>
+          <div class="pkg-row"><p class="pkg-label">Time with us</p><p class="pkg-val">Strategy sessions and regular check-ins</p></div>
+          <div class="pkg-row"><p class="pkg-label">Facilitation, invitations, communications</p><p class="pkg-val">Your team, with our guidance</p></div>
+          <div class="pkg-row"><p class="pkg-label">Coherence Conversation</p><p class="pkg-val"><span class="yes">✓ Included,</span> sized to your network</p></div>
+        </article>
+        <article class="pkg">
+          <div class="pkg-head">
+            <p class="pkg-size">Large</p>
+            <h3 class="pkg-name">Turnkey</h3>
+            <p class="pkg-sum">We organise the whole thing and build the team that makes it happen.</p>
+          </div>
+          <div class="pkg-row"><p class="pkg-label">Who runs the work</p><p class="pkg-val">We do, with a team we build for you</p></div>
+          <div class="pkg-row"><p class="pkg-label">Time with us</p><p class="pkg-val">A dedicated team for the whole engagement</p></div>
+          <div class="pkg-row"><p class="pkg-label">Facilitation, invitations, communications</p><p class="pkg-val">We run all of it, and train your staff to carry it on</p></div>
+          <div class="pkg-row"><p class="pkg-label">Coherence Conversation</p><p class="pkg-val"><span class="yes">✓ Included,</span> sized to your network</p></div>
+        </article>
+      </div>
+      <div class="pkg-note">
+        <span class="tick" aria-hidden="true">✓</span>
+        <span>A Coherence Conversation is part of every package. It fits the size of your network: from your team and immediate stakeholders up to the whole network.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. The journey -->
+  <section class="section journey" id="journey">
+    <div class="calli" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow">The journey underneath</div>
+        <h2 class="section-title">From loose connections <em>to building together.</em></h2>
+        <p class="section-dek">Every package follows the same path. Your members move through it together, and the agents keep them moving between the moments they meet.</p>
+      </div>
+      <div class="journey-track">
+        <div class="journey-step">
+          <div class="journey-num">01</div>
+          <div class="journey-name">Discovery</div>
+          <div class="journey-current">Members find out who is in the network and what each person brings.</div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-num">02</div>
+          <div class="journey-name">Connection</div>
+          <div class="journey-current">The right people meet, one to one, on purpose.</div>
+        </div>
+        <div class="journey-step void">
+          <div class="journey-num">03</div>
+          <div class="journey-name">Convergence</div>
+          <div class="journey-current">They ask: what can we do together?</div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-num">04</div>
+          <div class="journey-name">Seeding the collaboration</div>
+          <div class="journey-current">First projects take shape, with roles and next steps.</div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-num">05</div>
+          <div class="journey-name">Building together</div>
+          <div class="journey-current">Projects grow, and the network carries them.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Call to action -->
+  <section class="section section-off" id="contact">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <div class="eyebrow">Get started</div>
+          <h2 class="section-title">Book the workshop, <em>or take part in a conversation first.</em></h2>
+          <div class="contact-options">
+            <div class="contact-option">
+              <h3>Book the workshop</h3>
+              <p>One session at a fixed price. You leave knowing what agents and a Coherence Conversation will do for your network, and which package fits.</p>
+            </div>
+            <div class="contact-option">
+              <h3>Take part in a Coherence Conversation</h3>
+              <p>Join one as a participant. Meet someone one to one on the same questions, and feel what your members will feel.</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form" id="contact-form">
+          <!-- PLACEHOLDER: this form is not connected to anything yet. Wire it to the site's form handler before the page is linked. -->
+          <form action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('contact-form').classList.add('sent');">
+            <div class="field">
+              <label for="cf-interest">I'd like to</label>
+              <select id="cf-interest" name="interest">
+                <option>Book the workshop</option>
+                <option>Take part in a Coherence Conversation</option>
+                <option>Ask a question first</option>
+              </select>
+            </div>
+            <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="cf-network">Your network or organisation</label><input id="cf-network" name="network" autocomplete="organization"></div>
+            <div class="field"><label for="cf-message">Tell us about your network</label><textarea id="cf-message" name="message" rows="4" placeholder="Who are your members, and what do you want them to do together?"></textarea></div>
+            <button type="submit" class="btn btn-primary btn-lg">Send <span class="arrow" aria-hidden="true">→</span></button>
+          </form>
+          <div class="form-done" role="status"><strong>Thank you.</strong> We will reply within a few days to set a time.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div>
+        <div class="footer-brand-name">The Coherence Company</div>
+        <div class="footer-brand-tag" style="margin-top:8px">AI-powered collaboration infrastructure for collective sensemaking, coherent gatherings &amp; coordinated action.</div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h6>Explore</h6>
+      <a href="about.html">About</a>
+      <a href="vision.html">Vision</a>
+      <a href="conversations.html">Coherence Conversations</a>
+      <a href="iris.html">IRIS</a>
+      <a href="who-for.html">Who For</a>
+      <a href="join.html">Join Us</a>
+    </div>
+    <div class="footer-col">
+      <h6>Get in touch</h6>
+      <a href="start.html">Start a Conversation</a>
+      <a href="https://www.linkedin.com/company/the-coherence-company/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+    <div class="footer-col">
+      <h6>Legal</h6>
+      <a href="privacy.html">Privacy &amp; Consent</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 The Coherence Company</span>
+    <span>coherence.tv</span>
+  </div>
+</footer>
+
+</body>
+</html>
