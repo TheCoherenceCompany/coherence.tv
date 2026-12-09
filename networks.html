@@ -65,6 +65,32 @@
       color: var(--teal-800); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
     .how-list strong { font-weight: 500; color: var(--ink-900); }
 
+    /* Hero: who it is for */
+    .for-who { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 28px 0 36px; }
+    .for-label { font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-500); margin-right: 6px; }
+    .for-tag { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px 9px 12px; border-radius: 999px;
+      background: rgba(255,255,255,.78); border: 1px solid var(--teal-200); font-size: 15px; color: var(--ink-900); }
+    .for-tag svg { width: 18px; height: 18px; stroke: var(--teal-800); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* How: a member's path, people vs AI */
+    .path { margin-top: 56px; position: relative; z-index: 2; }
+    .path-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; margin-bottom: 24px; }
+    .path-head h3 { font-family: var(--font-display); font-weight: 400; font-size: 30px; line-height: 1.1; letter-spacing: -0.01em; color: var(--ink-900); margin: 0; }
+    .path-head h3 em { font-style: italic; color: var(--teal-800); }
+    .path-key { display: flex; gap: 16px; font-size: 13px; color: var(--ink-600); }
+    .path-key span { display: inline-flex; align-items: center; gap: 7px; }
+    .path-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: ps; }
+    .path-step { counter-increment: ps; border: 1px solid var(--border-1); border-radius: 16px; padding: 22px 20px 24px; background: #fff; display: flex; flex-direction: column; gap: 10px; }
+    .path-step.human { background: var(--teal-050); border-color: var(--teal-200); }
+    .path-step::before { content: "0" counter(ps); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: var(--teal-800); }
+    .path-step h4 { font-family: var(--font-display); font-weight: 400; font-size: 24px; line-height: 1.1; color: var(--ink-900); margin: 0; }
+    .path-step p { font-size: 14.5px; line-height: 1.55; color: var(--ink-700); margin: 0; }
+    .who { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+    .badge { display: inline-flex; align-items: center; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 4px 9px; border-radius: 999px; }
+    .badge.ai { background: var(--ink-900); color: #fff; }
+    .badge.people { background: #fff; color: var(--teal-900); border: 1px solid var(--teal-300); }
+
     /* Workshop */
     .workshop { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; position: relative; z-index: 2; }
     .workshop .section-title { margin-bottom: 24px; }
@@ -120,6 +146,7 @@
     @media (max-width: 960px) {
       .section { padding: 72px 0; }
       .shift, .how, .how-heart, .workshop, .contact { grid-template-columns: 1fr; }
+      .path-steps { grid-template-columns: 1fr 1fr; }
       .how-heart { gap: 28px; padding: 32px 28px; }
       .workshop, .contact { gap: 40px; }
       .packages { grid-template-columns: 1fr; grid-template-rows: none; row-gap: 20px; }
@@ -143,8 +170,50 @@
       .footer-bottom { flex-direction: column; gap: 8px; align-items: flex-start; }
       .calli { display: none; }
       .journey-num { margin-bottom: 14px; }
+      .path-steps { grid-template-columns: 1fr; }
       .journey-track { gap: 32px; }
     }
+
+    /* ---- network diagrams in "What changes" ---- */
+    .net-fig { margin: 0 0 24px; padding: 0 0 20px; border-bottom: 1px solid var(--border-1); }
+    .shift-col.after .net-fig { border-bottom-color: var(--teal-200); }
+    .net { display: block; width: 100%; height: auto; max-height: 230px; }
+    .net-fig figcaption { font-size: 13px; color: var(--ink-500); margin-top: 8px; text-align: center; }
+    .shift-col.after .net-fig figcaption { color: var(--teal-900); }
+    .net .l-spoke { stroke: var(--ink-300); stroke-width: 1.2; }
+    .net .l-faint { stroke: var(--ink-200); stroke-width: 1; stroke-dasharray: 3 4; }
+    .net .n-member { fill: #fff; stroke: var(--ink-400); stroke-width: 1.5; }
+    .net .n-drift { fill: #fff; stroke: var(--ink-300); stroke-width: 1.2; opacity: .7; }
+    .net .n-hub-busy { fill: none; stroke: var(--ink-300); stroke-width: 1; stroke-dasharray: 2 3; }
+    .net .n-hub { fill: var(--ink-800); }
+    .net .l-mesh { stroke: var(--teal-700); stroke-width: 1.4; }
+    .net .l-bridge { stroke: var(--teal-400); stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .net .l-lead { stroke: var(--teal-300); stroke-width: 1; }
+    .net .n-on { fill: var(--teal-100); stroke: var(--teal-800); stroke-width: 1.6; }
+    .net .n-lead { fill: var(--teal-800); }
+
+    /* ---- agent card with phone mockup ---- */
+    .how-agent { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; }
+    .how-agent ~ .how-part { grid-column: 1 / -1; }
+    .phone-fig { margin: 0; }
+    .phone { width: 300px; border-radius: 34px; padding: 10px; background: var(--ink-900); box-shadow: 0 24px 60px rgba(21,109,109,.22); }
+    .phone-bar { display: flex; align-items: center; gap: 10px; padding: 14px 14px 12px; background: #fff; border-radius: 26px 26px 0 0; border-bottom: 1px solid var(--border-1); }
+    .phone-bar img { width: 30px; height: 30px; border-radius: 999px; object-fit: contain; background: var(--teal-050); }
+    .phone-bar b { display: block; font-weight: 500; font-size: 13.5px; color: var(--ink-900); line-height: 1.2; }
+    .phone-bar span { font-size: 11px; color: var(--ink-500); }
+    .chat { background: var(--teal-050); border-radius: 0 0 26px 26px; padding: 12px 12px 18px; display: flex; flex-direction: column; gap: 8px; }
+    .chat .day { align-self: center; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-500); background: #fff; border-radius: 999px; padding: 3px 10px; margin: 0 0 4px; }
+    .chat .msg { max-width: 86%; margin: 0; padding: 8px 11px 6px; font-size: 13px; line-height: 1.42; color: var(--ink-800); border-radius: 14px; }
+    .chat .msg time { display: block; text-align: right; font-size: 10px; color: var(--ink-400); margin-top: 2px; }
+    .chat .in { align-self: flex-start; background: #fff; border-top-left-radius: 4px; box-shadow: 0 1px 1px rgba(15,15,15,.05); }
+    .chat .out { align-self: flex-end; background: var(--teal-200); border-top-right-radius: 4px; }
+    .chat .out time { color: var(--teal-900); }
+    .phone-fig figcaption { font-size: 12px; color: var(--ink-500); text-align: center; margin-top: 12px; }
+    @media (max-width: 860px) {
+      .how-agent { grid-template-columns: 1fr; gap: 28px; }
+      .phone-fig { justify-self: center; }
+    }
+    @media (max-width: 360px) { .phone { width: 100%; } }
   </style>
 </head>
 <body>
@@ -180,8 +249,15 @@
     <div class="calli in-gradient" style="background-image:url('assets/backgrounds/calligraphy-30.jpg');width:820px;height:820px;right:-160px;top:0" aria-hidden="true"></div>
     <div class="container">
       <div class="eyebrow">For networks and ecosystems</div>
-      <h1>Your members joined. <em>Now help them find each other.</em></h1>
-      <p class="page-hero-sub">The Coherence Conversation, agents for ecosystem building, and the consulting around them. For the people who run business networks, ecosystems, impact networks and the gatherings around them.</p>
+      <h1>The right people are already in your network. <em>Help them find each other.</em></h1>
+      <p class="page-hero-sub">The Coherence Conversation, agents for ecosystem building, and the consulting around them.</p>
+      <div class="for-who">
+        <span class="for-label">Built for</span>
+        <span class="for-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Business networks</span>
+        <span class="for-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M11 7 6 16M13 7l5 9M7.2 18h9.6"/></svg>Ecosystems</span>
+        <span class="for-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Impact networks</span>
+        <span class="for-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20c.6-3.4 2.8-5.5 5.5-5.5s4.9 2.1 5.5 5.5M14 15.2c.8-.5 1.6-.7 2.5-.7 2.3 0 4.2 1.9 4.7 5"/></svg>Gatherings</span>
+      </div>
       <div class="page-hero-ctas">
         <a class="btn btn-primary btn-lg" href="#contact">Book the workshop <span class="arrow" aria-hidden="true">→</span></a>
         <a class="btn btn-secondary btn-lg" href="#packages">See the packages</a>
@@ -210,8 +286,8 @@
         </article>
         <article class="grid-card">
           <span class="grid-card-num">03</span>
-          <h3>Everything runs through you.</h3>
-          <p>Every introduction, invitation and next step waits on the founders' time. The network moves only as fast as a few calendars.</p>
+          <h3>Introductions don't scale.</h3>
+          <p>Every good introduction needs someone who knows both people. That works for fifty members, not five hundred, and the network ends up waiting on a few busy connectors.</p>
         </article>
       </div>
     </div>
@@ -224,20 +300,22 @@
       <div class="section-head">
         <div class="eyebrow">What changes</div>
         <h2 class="section-title">Members find each other <em>and start things together.</em></h2>
-        <p class="section-dek">Your members know who is in the network and what each person brings. They meet on purpose, follow up, and start projects with each other. You stop being the switchboard and get back to leading.</p>
+        <p class="section-dek">Your members know who is in the network and what each person brings. They meet on purpose, follow up, and start projects with each other. Introductions stop waiting on a few busy people, and you get back to leading.</p>
       </div>
       <div class="shift">
         <div class="shift-col">
           <p class="shift-label">Today</p>
+          <figure class="net-fig"><svg class="net" viewBox="0 0 320 210" role="img" aria-label="Today: every member is linked only to one central connector, and some members drift away unconnected."><line x1="160" y1="105" x2="173.4" y2="33.5" class="l-spoke"/><line x1="160" y1="105" x2="227.2" y2="47.4" class="l-spoke"/><line x1="160" y1="105" x2="286.9" y2="68.9" class="l-faint"/><line x1="160" y1="105" x2="271.2" y2="113.6" class="l-spoke"/><line x1="160" y1="105" x2="249.6" y2="148.2" class="l-spoke"/><line x1="160" y1="105" x2="204.0" y2="171.2" class="l-spoke"/><line x1="160" y1="105" x2="146.6" y2="176.5" class="l-spoke"/><line x1="160" y1="105" x2="77.2" y2="178.6" class="l-faint"/><line x1="160" y1="105" x2="57.0" y2="133.3" class="l-spoke"/><line x1="160" y1="105" x2="48.8" y2="96.4" class="l-spoke"/><line x1="160" y1="105" x2="49.6" y2="49.8" class="l-faint"/><line x1="160" y1="105" x2="116.0" y2="38.8" class="l-spoke"/><circle cx="173.4" cy="33.5" r="6" class="n-member"/><circle cx="227.2" cy="47.4" r="6" class="n-member"/><circle cx="286.9" cy="68.9" r="6" class="n-drift"/><circle cx="271.2" cy="113.6" r="6" class="n-member"/><circle cx="249.6" cy="148.2" r="6" class="n-member"/><circle cx="204.0" cy="171.2" r="6" class="n-member"/><circle cx="146.6" cy="176.5" r="6" class="n-member"/><circle cx="77.2" cy="178.6" r="6" class="n-drift"/><circle cx="57.0" cy="133.3" r="6" class="n-member"/><circle cx="48.8" cy="96.4" r="6" class="n-member"/><circle cx="49.6" cy="49.8" r="6" class="n-drift"/><circle cx="116.0" cy="38.8" r="6" class="n-member"/><circle cx="160" cy="105" r="13" class="n-hub-busy"/><circle cx="160" cy="105" r="8" class="n-hub"/></svg><figcaption>Every introduction runs through a few people.</figcaption></figure>
           <ul>
             <li>Members pay, join and wait for something to happen.</li>
             <li>Good meetings happen by luck.</li>
             <li>Follow-up depends on who remembers.</li>
-            <li>The founders make every introduction.</li>
+            <li>Introductions depend on a few connectors.</li>
           </ul>
         </div>
         <div class="shift-col after">
           <p class="shift-label">With us</p>
+          <figure class="net-fig"><svg class="net" viewBox="0 0 320 210" role="img" aria-label="With us: the same members form clusters and connect directly to each other, with a few bridges between clusters; you stay linked to each cluster as its leader."><line x1="101.7" y1="72.5" x2="65.1" y2="81.3" class="l-mesh"/><line x1="101.7" y1="72.5" x2="54.3" y2="51.5" class="l-mesh"/><line x1="101.7" y1="72.5" x2="90.9" y2="42.7" class="l-mesh"/><line x1="65.1" y1="81.3" x2="54.3" y2="51.5" class="l-mesh"/><line x1="65.1" y1="81.3" x2="90.9" y2="42.7" class="l-mesh"/><line x1="54.3" y1="51.5" x2="90.9" y2="42.7" class="l-mesh"/><line x1="262.8" y1="87.2" x2="224.9" y2="83.7" class="l-mesh"/><line x1="262.8" y1="87.2" x2="229.2" y2="52.8" class="l-mesh"/><line x1="262.8" y1="87.2" x2="267.1" y2="56.3" class="l-mesh"/><line x1="224.9" y1="83.7" x2="229.2" y2="52.8" class="l-mesh"/><line x1="224.9" y1="83.7" x2="267.1" y2="56.3" class="l-mesh"/><line x1="229.2" y1="52.8" x2="267.1" y2="56.3" class="l-mesh"/><line x1="173.2" y1="189.2" x2="140.0" y2="173.9" class="l-mesh"/><line x1="173.2" y1="189.2" x2="158.8" y2="146.8" class="l-mesh"/><line x1="173.2" y1="189.2" x2="192.0" y2="162.1" class="l-mesh"/><line x1="140.0" y1="173.9" x2="158.8" y2="146.8" class="l-mesh"/><line x1="140.0" y1="173.9" x2="192.0" y2="162.1" class="l-mesh"/><line x1="158.8" y1="146.8" x2="192.0" y2="162.1" class="l-mesh"/><line x1="65.1" y1="81.3" x2="262.8" y2="87.2" class="l-bridge"/><line x1="229.2" y1="52.8" x2="140.0" y2="173.9" class="l-bridge"/><line x1="192.0" y1="162.1" x2="90.9" y2="42.7" class="l-bridge"/><line x1="54.3" y1="51.5" x2="173.2" y2="189.2" class="l-bridge"/><line x1="160" y1="104" x2="78" y2="62" class="l-lead"/><line x1="160" y1="104" x2="246" y2="70" class="l-lead"/><line x1="160" y1="104" x2="166" y2="168" class="l-lead"/><circle cx="101.7" cy="72.5" r="6" class="n-on"/><circle cx="65.1" cy="81.3" r="6" class="n-on"/><circle cx="54.3" cy="51.5" r="6" class="n-on"/><circle cx="90.9" cy="42.7" r="6" class="n-on"/><circle cx="262.8" cy="87.2" r="6" class="n-on"/><circle cx="224.9" cy="83.7" r="6" class="n-on"/><circle cx="229.2" cy="52.8" r="6" class="n-on"/><circle cx="267.1" cy="56.3" r="6" class="n-on"/><circle cx="173.2" cy="189.2" r="6" class="n-on"/><circle cx="140.0" cy="173.9" r="6" class="n-on"/><circle cx="158.8" cy="146.8" r="6" class="n-on"/><circle cx="192.0" cy="162.1" r="6" class="n-on"/><circle cx="160" cy="104" r="7" class="n-lead"/></svg><figcaption>Members connect directly, in clusters. You lead.</figcaption></figure>
           <ul>
             <li>Members know what the others know, need and offer.</li>
             <li>The right people meet, one to one, on purpose.</li>
@@ -271,17 +349,69 @@
             <li><span class="tick" aria-hidden="true">✓</span><span><strong>Checked by people</strong> before anyone acts on it.</span></li>
           </ul>
         </article>
-        <article class="how-part">
-          <span class="how-tag">Agents for ecosystem building</span>
-          <h3>The follow-up happens.</h3>
-          <p>An agent is a piece of AI software that does a defined job for you, under your direction.</p>
-          <p>Ours invite your members, pair them for conversations, and keep them connected afterwards with personal updates and introductions, in the channels they already use, such as WhatsApp and Telegram. We build and tune them for your network.</p>
+        <article class="how-part how-agent">
+          <div>
+            <span class="how-tag">Agents for ecosystem building</span>
+            <h3>The follow-up happens.</h3>
+            <p>An agent is a piece of AI software that does a defined job for you, under your direction.</p>
+            <p>Ours invite your members, pair them for conversations, and keep them connected afterwards with personal updates and introductions, in the channels they already use, such as WhatsApp and Telegram. We build and tune them for your network.</p>
+          </div>
+          <figure class="phone-fig">
+            <div class="phone" role="img" aria-label="Example chat: the network's agent tells Ana that Lena wants to test the idea she mentioned, offers an introduction, Ana says yes, and the agent confirms it has introduced them.">
+              <div class="phone-bar">
+                <img src="assets/Logo-square.png" alt="" width="30" height="30">
+                <div><b>Harbour Network guide</b><span>agent · replies in seconds</span></div>
+              </div>
+              <div class="chat">
+                <p class="day">Tuesday</p>
+                <p class="msg in">Hi Ana, thanks for your conversation with Tomás last week. You said you're looking for someone to pilot your reusable packaging idea.<time>09:12</time></p>
+                <p class="msg in">Lena from the Porto chapter buys for three food co-ops and wants to test exactly that. Shall I introduce you?<time>09:12</time></p>
+                <p class="msg out">Yes please! Thursday morning works for me.<time>09:20</time></p>
+                <p class="msg in">Done. You're both in a new chat with three times that suit Lena. ✓<time>09:21</time></p>
+              </div>
+            </div>
+            <figcaption>Example message from a network's agent</figcaption>
+          </figure>
         </article>
         <article class="how-part">
           <span class="how-tag">Consulting</span>
           <h3>Designed and run with you.</h3>
           <p>Every network is different, so we design the conversations and the agents for yours. We build in stages, review each one with you, and run it with you for as long as you need us.</p>
         </article>
+      </div>
+      <!-- A member's path: where AI is used and where people decide. DRAFT: confirm each step with Yorin. -->
+      <div class="path">
+        <div class="path-head">
+          <h3>What a member experiences, <em>step by step.</em></h3>
+          <div class="path-key"><span><span class="badge ai">AI</span> the agents do it</span><span><span class="badge people">People</span> humans do or decide it</span></div>
+        </div>
+        <ol class="path-steps">
+          <li class="path-step">
+            <h4>Invite</h4>
+            <p>An agent messages each member on WhatsApp or Telegram and asks a few short questions about what they do and what they are looking for.</p>
+            <div class="who"><span class="badge ai">AI</span></div>
+          </li>
+          <li class="path-step">
+            <h4>Match</h4>
+            <p>The AI suggests who should meet whom, and why. Your team checks the pairs before any invitation goes out.</p>
+            <div class="who"><span class="badge ai">AI</span><span class="badge people">People</span></div>
+          </li>
+          <li class="path-step human">
+            <h4>Meet</h4>
+            <p>Two members talk one to one, online or in person, on the same set of questions. No AI in the room, just two people and full attention.</p>
+            <div class="who"><span class="badge people">People</span></div>
+          </li>
+          <li class="path-step">
+            <h4>Capture</h4>
+            <p>The AI drafts what each person knows, needs and offers. Each member reads it and approves it before anyone else sees it.</p>
+            <div class="who"><span class="badge ai">AI</span><span class="badge people">People</span></div>
+          </li>
+          <li class="path-step">
+            <h4>Follow up</h4>
+            <p>The agent sends personal introductions and reminders, and you get a picture of the themes your network shares.</p>
+            <div class="who"><span class="badge ai">AI</span></div>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
@@ -343,7 +473,7 @@
           <div class="pkg-head">
             <p class="pkg-size">Large</p>
             <h3 class="pkg-name">Turnkey</h3>
-            <p class="pkg-sum">We organise the whole thing and build the team that makes it happen.</p>
+            <p class="pkg-sum">We organize the whole thing and build the team that makes it happen.</p>
           </div>
           <div class="pkg-row"><p class="pkg-label">Who runs the work</p><p class="pkg-val">We do, with a team we build for you</p></div>
           <div class="pkg-row"><p class="pkg-label">Time with us</p><p class="pkg-val">A dedicated team for the whole engagement</p></div>
@@ -428,7 +558,7 @@
             </div>
             <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" required autocomplete="name"></div>
             <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
-            <div class="field"><label for="cf-network">Your network or organisation</label><input id="cf-network" name="network" autocomplete="organization"></div>
+            <div class="field"><label for="cf-network">Your network or organization</label><input id="cf-network" name="network" autocomplete="organization"></div>
             <div class="field"><label for="cf-message">Tell us about your network</label><textarea id="cf-message" name="message" rows="4" placeholder="Who are your members, and what do you want them to do together?"></textarea></div>
             <button type="submit" class="btn btn-primary btn-lg">Send <span class="arrow" aria-hidden="true">→</span></button>
           </form>
