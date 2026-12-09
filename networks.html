@@ -216,6 +216,29 @@
       .phone-fig { justify-self: center; }
     }
     @media (max-width: 360px) { .phone { width: 100%; } }
+
+    /* ---- ink and teal illustrations ---- */
+    .illo { margin: 0; }
+    .illo img { display: block; width: 100%; height: auto; }
+    .illo-band { margin: 8px 0 48px; position: relative; z-index: 1; }
+    /* soften the paper edge so the drawing melts into the page */
+    .illo-band img, .illo-agent img, .illo-change img {
+      filter: brightness(1.04);
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+      mask-composite: intersect;
+    }
+    .change-head { display: grid; grid-template-columns: 1fr 380px; gap: 48px; align-items: end; position: relative; z-index: 2; margin-bottom: 8px; }
+    .change-head .section-head { margin-bottom: 0; align-self: center; }
+    .illo-change img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 100%; mix-blend-mode: multiply; }
+    .illo-agent { margin: -8px 0 24px; max-width: 560px; }
+    .illo-agent img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 62%; }
+    @media (max-width: 960px) {
+      .change-head { grid-template-columns: 1fr; gap: 24px; }
+      .illo-change { max-width: 440px; }
+    }
+    @media (max-width: 720px) { .illo-band { margin: 0 -12px 32px; } }
   </style>
 </head>
 <body>
@@ -275,6 +298,9 @@
         <h2 class="section-title">Members join. <em>Then they drift.</em></h2>
         <p class="section-dek">You built a network of good people. Most of them never meet the people they should work with.</p>
       </div>
+      <figure class="illo illo-band">
+        <img src="assets/networks/problem-drift.jpg" width="2415" height="1035" loading="lazy" alt="Illustration of a networking event: small groups talk among themselves with wide empty floor between them, a pair leaves with their coats, and one man stands alone with a coffee.">
+      </figure>
       <div class="card-grid cols-3 problem-grid">
         <article class="grid-card">
           <span class="grid-card-num">01</span>
@@ -299,10 +325,15 @@
   <section class="section section-teal" id="change">
     <div class="calli v-edge-right subtle" style="background-image:url('assets/backgrounds/calligraphy-24.jpg')" aria-hidden="true"></div>
     <div class="container">
+      <div class="change-head">
       <div class="section-head">
         <div class="eyebrow">What changes</div>
         <h2 class="section-title">Members find each other <em>and start things together.</em></h2>
         <p class="section-dek">Your members know who is in the network and what each person brings. They meet on purpose, follow up, and start projects with each other. Introductions stop waiting on a few busy people, and you get back to leading.</p>
+      </div>
+        <figure class="illo illo-change">
+          <img src="assets/networks/hero-pair.jpg" width="1600" height="2000" loading="lazy" alt="Illustration of two members at a café table after an introduction, one talking with an open hand, the other listening and smiling.">
+        </figure>
       </div>
       <div class="shift">
         <div class="shift-col">
@@ -353,6 +384,9 @@
         </article>
         <article class="how-part how-agent">
           <div>
+            <figure class="illo illo-agent">
+              <img src="assets/networks/agent-followup.jpg" width="1600" height="1600" loading="lazy" alt="">
+            </figure>
             <span class="how-tag">Agents for ecosystem building</span>
             <h3>The follow-up happens.</h3>
             <p>An agent is a piece of AI software that does a defined job for you, under your direction.</p>
