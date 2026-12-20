@@ -1,3 +1,5 @@
+> **Site build.** This repository also builds coherence.tv with Astro (`npm run build` → `dist/`); see `docs/astro-migration-status.md`. The files below describe the design system.
+
 # Coherence Design System
 
 A design system for **The Coherence Company** — built from the brand mark, the hero reference, and the brief: *primarily white, light, teal-accented, simple, minimal, generous whitespace.*

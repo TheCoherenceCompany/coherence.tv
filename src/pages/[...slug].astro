@@ -1,0 +1,38 @@
+---
+/* The eleven pages that were React components (site/pages.jsx), rendered once at build time
+   by React: complete HTML, no React in the browser. One route per key in routes.ts. */
+import { renderToStaticMarkup } from 'react-dom/server';
+import React from 'react';
+import Base from '../layouts/Base.astro';
+import { Nav, Footer } from '../react/shared.jsx';
+import * as P from '../react/pages.jsx';
+import { ROUTES, HOME, type RouteKey } from '../lib/routes';
+
+const COMPONENT: Record<string, React.ComponentType> = {
+  home: P.PageHome, about: P.PageAbout, vision: P.PageVision, 'coherence-journey': P.PageCoherenceJourney,
+  conversations: P.PageConversations, coherenceconversations: P.PageEvent, iris: P.PageIris,
+  closedbeta2026: P.PageClosedBeta, 'who-for': P.PageWhoFor, 'who-for-events': P.PageWhoForEvents,
+  'who-for-companies': P.PageWhoForCompanies, 'who-for-networks': P.PageWhoForNetworks,
+  'who-for-civic': P.PageWhoForCivic, join: P.PageJoin, start: P.PageStart,
+};
+
+export function getStaticPaths() {
+  const keys = Object.entries(ROUTES).filter(([, r]) => (r as { spa?: string }).spa).map(([k]) => k as RouteKey);
+  return keys.map((key) => ({
+    params: { slug: key === HOME ? undefined : key },
+    props: { key },
+  }));
+}
+
+const { key } = Astro.props as { key: RouteKey };
+const Page = COMPONENT[key];
+const spa = (ROUTES[key] as { spa?: string }).spa ?? key;
+const html = renderToStaticMarkup(
+  React.createElement(React.Fragment, null,
+    React.createElement(Nav, { page: spa }),
+    React.createElement(Page),
+    React.createElement(Footer),
+  ),
+);
+---
+<Base page={key}><Fragment set:html={html} /></Base>

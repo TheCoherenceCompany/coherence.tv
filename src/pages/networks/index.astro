@@ -1,0 +1,8 @@
+---
+/* networks: the old stand-alone page, markup and styles carried over unchanged (links and asset
+   paths made root-relative, embedded images and fonts moved out of the HTML). */
+import Base from '../../layouts/Base.astro';
+import body from '../../content/networks.html?raw';
+import '../../styles/page-networks.css';
+---
+<Base page="networks" wrap={false} ><Fragment set:html={body} /></Base>

@@ -1,0 +1,62 @@
+---
+/* The document shell shared by every page (head, fonts, wrappers). Base.astro adds the site
+   stylesheets to it; stand-alone pages that bring their own CSS use it directly. Same wrappers as the old React app (`#root > .page`) so the
+   existing stylesheets lay it out unchanged. Pages pass `page` (a key in routes.ts) and get
+   title, description, canonical, share card and JSON-LD from the registry. */
+
+
+import Head from '../components/Head.astro';
+import { site } from '../site.config';
+import { route, href, HOME, type RouteKey, type Route } from '../lib/routes';
+import { organization, website } from '../lib/structured-data';
+
+interface Props {
+  page?: RouteKey;
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  /** Page-specific extra stylesheet is imported by the page itself; this only sets the body class. */
+  bodyClass?: string;
+  jsonLd?: Record<string, unknown>[];
+  /** false when the page content draws its own nav and footer. */
+  wrap?: boolean;
+  /** Google Fonts link (the stand-alone article carries its own font files). */
+  fonts?: boolean;
+  /** The small behaviour script (nav border, tabs). */
+  script?: boolean;
+}
+const { page, bodyClass, wrap = true, fonts = true, script = true } = Astro.props;
+const r: Partial<Route> = page ? route(page) : {};
+const title = Astro.props.title ?? r.title ?? site.name;
+const description = Astro.props.description ?? r.description ?? site.description;
+const noindex = Astro.props.noindex ?? r.noindex ?? false;
+const jsonLd = [...(page === HOME ? [organization(), website()] : []), ...(Astro.props.jsonLd ?? [])];
+---
+<!doctype html>
+<html lang={site.lang}>
+<head>
+  <Head
+    title={title}
+    description={description}
+    ogTitle={r.ogTitle}
+    ogDescription={r.ogDescription}
+    path={page ? href(page) : undefined}
+    image={r.image}
+    imageAlt={r.imageAlt}
+    lang={site.lang}
+    type={r.type}
+    noindex={noindex}
+    jsonLd={jsonLd}
+  />
+  {fonts && <>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lexend:wght@200;300;400;500;600;700&family=Noto+Serif:wght@300;400;500;600&display=swap">
+  </>}
+  <slot name="head" />
+</head>
+<body class={bodyClass}>
+  {wrap ? <div id="root"><div class="page"><slot /></div></div> : <slot />}
+  {script && <script>import '../scripts/site';</script>}
+</body>
+</html>

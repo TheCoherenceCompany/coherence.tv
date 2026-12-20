@@ -1,0 +1,8 @@
+---
+/* journey-article: the old stand-alone page, markup and styles carried over unchanged (links and asset
+   paths made root-relative, embedded images and fonts moved out of the HTML). */
+import Document from '../../layouts/Document.astro';
+import body from '../../content/journey-article.html?raw';
+import '../../styles/page-journey-article.css';
+---
+<Document page="journey-article" wrap={false} fonts={false} script={false}><Fragment set:html={body} /></Document>

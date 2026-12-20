@@ -1,0 +1,9 @@
+---
+/* A page drawn by the old shared stylesheets (site/styles.css + colors_and_type.css, kept
+   as they are; the brand file brand/tokens.json records the same values). */
+import '../../site/styles.css';
+import '../styles/shims.css';
+import Document from './Document.astro';
+const props = Astro.props;
+---
+<Document {...props}><slot /></Document>

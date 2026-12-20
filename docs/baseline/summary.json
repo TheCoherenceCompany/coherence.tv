@@ -1,0 +1,218 @@
+{
+  "base": "https://coherence.tv",
+  "side": "old",
+  "reducedMotion": true,
+  "javaScript": true,
+  "capturedAt": "2026-12-20T09:35:55.324Z",
+  "pages": [
+    {
+      "key": "home",
+      "url": "https://coherence.tv/index.html",
+      "status": 200,
+      "rawBytes": 2658,
+      "desktopHeight": 8034,
+      "title": "The Coherence Company · Activate the people in your event before they arrive",
+      "textChars": 9118,
+      "h1": 1,
+      "mobileHeight": 13758
+    },
+    {
+      "key": "vision",
+      "url": "https://coherence.tv/vision.html",
+      "status": 200,
+      "rawBytes": 1210,
+      "desktopHeight": 9573,
+      "title": "Vision · The Coherence Company",
+      "textChars": 9831,
+      "h1": 1,
+      "mobileHeight": 17203
+    },
+    {
+      "key": "conversations",
+      "url": "https://coherence.tv/conversations.html",
+      "status": 200,
+      "rawBytes": 2695,
+      "desktopHeight": 10067,
+      "title": "Coherence Conversations · Dialogue into Sensemaking, Matchmaking and Action",
+      "textChars": 9461,
+      "h1": 1,
+      "mobileHeight": 17989
+    },
+    {
+      "key": "who-for",
+      "url": "https://coherence.tv/who-for.html",
+      "status": 200,
+      "rawBytes": 1199,
+      "desktopHeight": 6259,
+      "title": "Who It's For | The Coherence Company",
+      "textChars": 6102,
+      "h1": 1,
+      "mobileHeight": 11359
+    },
+    {
+      "key": "who-for-events",
+      "url": "https://coherence.tv/who-for-events.html",
+      "status": 200,
+      "rawBytes": 1147,
+      "desktopHeight": 7719,
+      "title": "Event Organizers · The Coherence Company",
+      "textChars": 7284,
+      "h1": 1,
+      "mobileHeight": 14150
+    },
+    {
+      "key": "who-for-companies",
+      "url": "https://coherence.tv/who-for-companies.html",
+      "status": 200,
+      "rawBytes": 1172,
+      "desktopHeight": 6827,
+      "title": "Companies & AI-Native Orgs · The Coherence Company",
+      "textChars": 6793,
+      "h1": 1,
+      "mobileHeight": 13447
+    },
+    {
+      "key": "who-for-networks",
+      "url": "https://coherence.tv/who-for-networks.html",
+      "status": 200,
+      "rawBytes": 1120,
+      "desktopHeight": 6089,
+      "title": "Ecosystems & Communities · The Coherence Company",
+      "textChars": 5397,
+      "h1": 1,
+      "mobileHeight": 11448
+    },
+    {
+      "key": "who-for-civic",
+      "url": "https://coherence.tv/who-for-civic.html",
+      "status": 200,
+      "rawBytes": 1136,
+      "desktopHeight": 6678,
+      "title": "Civic Ecosystems · The Coherence Company",
+      "textChars": 5608,
+      "h1": 1,
+      "mobileHeight": 13052
+    },
+    {
+      "key": "iris",
+      "url": "https://coherence.tv/iris.html",
+      "status": 200,
+      "rawBytes": 2691,
+      "desktopHeight": 2713,
+      "title": "IRIS by The Coherence Company | Humans and AI, Wiser Together",
+      "textChars": 1878,
+      "h1": 1,
+      "mobileHeight": 3979
+    },
+    {
+      "key": "coherenceconversations",
+      "url": "https://coherence.tv/coherenceconversations.html",
+      "status": 200,
+      "rawBytes": 2549,
+      "desktopHeight": 7765,
+      "title": "Coherence Conversations Event · The Coherence Company",
+      "textChars": 6391,
+      "h1": 1,
+      "mobileHeight": 13861
+    },
+    {
+      "key": "join",
+      "url": "https://coherence.tv/join.html",
+      "status": 200,
+      "rawBytes": 2454,
+      "desktopHeight": 9871,
+      "title": "Join Us · The Coherence Company",
+      "textChars": 9291,
+      "h1": 1,
+      "mobileHeight": 18474
+    },
+    {
+      "key": "start",
+      "url": "https://coherence.tv/start.html",
+      "status": 200,
+      "rawBytes": 2495,
+      "desktopHeight": 4903,
+      "title": "Start a Conversation · The Coherence Company",
+      "textChars": 2552,
+      "h1": 1,
+      "mobileHeight": 6502
+    },
+    {
+      "key": "about",
+      "url": "https://coherence.tv/about.html",
+      "status": 200,
+      "rawBytes": 2749,
+      "desktopHeight": 8069,
+      "title": "About The Coherence Company | Humans and AI, Wiser Together",
+      "textChars": 7968,
+      "h1": 1,
+      "mobileHeight": 14149
+    },
+    {
+      "key": "coherence-journey",
+      "url": "https://coherence.tv/coherence-journey.html",
+      "status": 200,
+      "rawBytes": 1192,
+      "desktopHeight": 10833,
+      "title": "The Coherence Journey | The Coherence Company",
+      "textChars": 10753,
+      "h1": 1,
+      "mobileHeight": 19354
+    },
+    {
+      "key": "closedbeta2026",
+      "url": "https://coherence.tv/closedbeta2026.html",
+      "status": 200,
+      "rawBytes": 2562,
+      "desktopHeight": 6267,
+      "title": "Closed Beta · The Coherence Company",
+      "textChars": 6562,
+      "h1": 1,
+      "mobileHeight": 12112
+    },
+    {
+      "key": "privacy",
+      "url": "https://coherence.tv/privacy.html",
+      "status": 200,
+      "rawBytes": 39049,
+      "desktopHeight": 20961,
+      "title": "Privacy Policy · The Coherence Company",
+      "textChars": 24649,
+      "h1": 1,
+      "mobileHeight": 29513
+    },
+    {
+      "key": "terms",
+      "url": "https://coherence.tv/terms.html",
+      "status": 200,
+      "rawBytes": 36743,
+      "desktopHeight": 20589,
+      "title": "User Agreement and Terms of Use · The Coherence Company",
+      "textChars": 23368,
+      "h1": 1,
+      "mobileHeight": 28658
+    },
+    {
+      "key": "networks",
+      "url": "https://coherence.tv/networks",
+      "status": 200,
+      "rawBytes": 50549,
+      "desktopHeight": 8531,
+      "title": "For networks and ecosystems · The Coherence Company",
+      "textChars": 7346,
+      "h1": 1,
+      "mobileHeight": 14419
+    },
+    {
+      "key": "journey-article",
+      "url": "https://coherence.tv/journey-article",
+      "status": 200,
+      "rawBytes": 2562300,
+      "desktopHeight": 33137,
+      "title": "Mapping the Coherence Journey: Collaboration in the exponential age",
+      "textChars": 60404,
+      "h1": 1,
+      "mobileHeight": 54484
+    }
+  ]
+}
