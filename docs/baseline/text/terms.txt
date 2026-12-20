@@ -1,0 +1,617 @@
+Home
+User Agreement and Terms of Use
+Effective date: 1 August 2026 · Last updated: 1 August 2026
+1. About these Terms
+
+These User Agreement and Terms of Use (“Terms”) govern access to and use of the internal LinkedIn publishing application operated by The Gathering LDA, trading as The Coherence Company.
+
+In these Terms:
+
+“Application” means the internal software application used to prepare, review, schedule and publish content to The Coherence Company’s LinkedIn Page;
+“Company”, “we”, “us” or “our” means The Gathering LDA, trading as The Coherence Company;
+“LinkedIn” means the LinkedIn platform and its associated services, applications and APIs;
+“Page” means The Coherence Company’s official LinkedIn organization Page; and
+“User”, “you” or “your” means an authorized employee, founder, contractor, consultant or other team member who accesses or uses the Application.
+
+The Application is an internal business tool. It is not currently offered to customers, members of the public or third-party organizations.
+
+By accessing or using the Application, you confirm that you have read and agree to comply with these Terms.
+
+2. Company details
+
+The Application is operated by:
+
+The Gathering LDA
+Trading as The Coherence Company
+
+NIPC/NIF: 518048969
+VAT number: PT518048969
+
+Registered address:
+Casal das Bombarreiras, Rua das Quintas
+Outeiro da Zibreira, Dois Portos
+Torres Vedras
+2565-189
+Portugal
+
+Telephone: +351 916 676 834
+Email: team@coherence.tv
+
+3. Relationship with other agreements
+
+These Terms govern your use of the Application.
+
+They do not replace or amend any applicable:
+
+employment agreement;
+consultancy or contractor agreement;
+confidentiality agreement;
+intellectual-property agreement;
+data-processing agreement;
+internal communications policy;
+information-security policy;
+social-media policy; or
+other agreement between you and The Gathering LDA.
+
+Where another applicable agreement imposes stricter confidentiality, security, approval or conduct requirements, those stricter requirements continue to apply.
+
+Nothing in these Terms creates an employment, agency, partnership or joint-venture relationship where one does not already exist.
+
+4. Purpose of the Application
+
+The Application is intended to support The Coherence Company’s authorized public communications on LinkedIn.
+
+Depending on its current functionality, the Application may allow authorized Users to:
+
+connect an authorized LinkedIn account;
+confirm their role in relation to the Page;
+prepare and edit draft posts;
+upload images, videos, documents or other media;
+submit content for internal review;
+approve content for publication;
+schedule posts;
+publish approved content;
+record publication status;
+review a limited publication history; and
+diagnose failed or incomplete publication attempts.
+
+The Application may change as it is developed. Features may be added, modified, suspended or removed.
+
+5. Eligibility and authorization
+
+You may use the Application only if:
+
+you are at least 18 years old;
+you have been expressly authorized by The Gathering LDA;
+you have a legitimate business reason to use the Application;
+you have any necessary LinkedIn Page role or administrative permission;
+your use is consistent with your role and responsibilities;
+you comply with these Terms and applicable internal policies; and
+your access has not been suspended or withdrawn.
+
+Access is personal to you. You must not allow another person to use your account, LinkedIn authorization, access token or credentials.
+
+The Company may determine, change or withdraw your permissions at any time.
+
+6. LinkedIn authorization
+
+The Application may require you to connect your LinkedIn account through LinkedIn’s authorization process.
+
+By connecting your account, you confirm that:
+
+the account belongs to you;
+the information associated with the account is accurate;
+you are entitled to grant the requested permissions;
+you are authorized to act in relation to the Page;
+you will not connect another person’s account;
+you will not connect a Page that you are not authorized to manage; and
+you understand that LinkedIn may independently restrict, revoke or modify access.
+
+The Application does not require you to provide your LinkedIn password directly to The Gathering LDA.
+
+LinkedIn’s organization-posting permission is restricted to authenticated members holding an eligible Page role, such as Administrator or Content Admin.
+
+7. Your responsibilities
+
+When using the Application, you must:
+
+act within the authority granted to you;
+follow the Company’s editorial and approval processes;
+review content carefully before approving or publishing it;
+verify factual claims where reasonably necessary;
+protect confidential information;
+protect your login credentials and connected accounts;
+use appropriate security measures;
+notify the Company promptly of errors or suspected misuse;
+ensure that publication content has appropriate internal approval;
+obtain necessary licenses, permissions, consents and releases;
+comply with applicable laws;
+comply with LinkedIn’s applicable terms and policies; and
+avoid conduct that could damage the Company, its Page, systems or reputation.
+
+You are responsible for actions carried out using your authorized account unless those actions result from a security failure that was not caused or contributed to by you.
+
+8. Publication authority and approvals
+
+Access to the Application does not necessarily give you authority to publish content without review.
+
+The Company may assign different roles, including:
+
+draft creator;
+editor;
+reviewer;
+approver;
+scheduler;
+publisher; and
+administrator.
+
+You must respect the permissions assigned to you.
+
+You must not circumvent an approval process, publish an unapproved draft or use another person’s permissions.
+
+Where approval is required, content must not be published until the designated approver has provided approval through the agreed process.
+
+The Company may remove, amend or correct published content where it considers this appropriate.
+
+9. Content standards
+
+Content submitted or published through the Application must:
+
+be accurate to the best of the User’s knowledge;
+be relevant to The Coherence Company;
+be consistent with approved messaging and brand guidance;
+respect the dignity, privacy and rights of others;
+distinguish fact, opinion and speculation appropriately;
+identify commercial relationships or sponsorships where legally required;
+comply with applicable advertising and consumer-protection rules;
+use intellectual property lawfully; and
+be suitable for a professional public platform.
+
+Content must not:
+
+be unlawful, fraudulent, false or deliberately misleading;
+defame another person or organization;
+infringe copyright, trade marks, privacy, publicity or other rights;
+disclose confidential, commercially sensitive or privileged information;
+contain personal data that has not been approved for publication;
+harass, threaten, intimidate or discriminate against others;
+promote hatred or violence;
+contain malware, malicious links or harmful code;
+impersonate another person or organization;
+manipulate engagement through spam or deceptive practices;
+breach a contractual or fiduciary obligation;
+violate LinkedIn’s rules; or
+expose The Gathering LDA to avoidable legal, security or reputational risk.
+
+LinkedIn requires users to provide only content they have the right to share and content that does not violate the law or another person’s rights.
+
+10. Intellectual property and content ownership
+10.1 Company content
+
+Unless otherwise agreed in writing, content created by employees, contractors or consultants for The Coherence Company as part of their assigned work is owned or licensed by The Gathering LDA according to the relevant employment, consultancy, contractor or intellectual-property agreement.
+
+These Terms do not independently transfer intellectual-property rights where those rights are governed by another agreement or applicable law.
+
+10.2 Third-party content
+
+You must not submit or publish third-party content unless:
+
+the Company owns it;
+it is properly licensed;
+permission has been obtained;
+its use is otherwise legally permitted; or
+it is linked to or quoted in a lawful and appropriately attributed manner.
+
+You are responsible for checking that images, graphics, music, video, documents and other media are authorized for publication.
+
+LinkedIn’s guidance for organization posts specifically requires images used through its APIs to be owned by the author or organization.
+
+10.3 Limited technical license
+
+To the extent that you personally retain rights in content submitted through the Application, you grant The Gathering LDA a non-exclusive, worldwide, royalty-free license to:
+
+store the content;
+reproduce it for internal review;
+edit or format it;
+create technical previews or derivatives;
+transmit it to LinkedIn;
+publish it on the Page;
+maintain internal records; and
+use it for The Coherence Company’s authorized communications.
+
+This license is limited to operating the Application and carrying out approved Company communications.
+
+11. Personal data and privacy
+
+Personal data processed through the Application is handled in accordance with the Application’s Privacy Policy.
+
+The Privacy Policy explains:
+
+what personal data is collected;
+why it is processed;
+the applicable lawful bases;
+who may receive it;
+how long it is retained;
+how LinkedIn authorization may be disconnected; and
+how individuals may exercise their data-protection rights.
+
+Privacy-related questions and requests may be sent to: team@coherence.tv
+
+You must not use the Application to collect, upload or publish personal data beyond what is reasonably necessary and authorized.
+
+You must not upload sensitive or special-category personal data unless its use has been expressly approved and a valid legal basis has been confirmed.
+
+12. Confidential information
+
+You must not submit or publish confidential information through the Application unless its publication has been expressly authorized.
+
+Confidential information may include:
+
+unpublished financial information;
+customer, partner or investor information;
+personal data;
+trade secrets;
+source code;
+system credentials;
+access tokens;
+product roadmaps;
+internal strategy;
+legal advice;
+draft agreements;
+employment or contractor matters;
+security vulnerabilities;
+unpublished research; and
+information received under a confidentiality obligation.
+
+If you accidentally submit or publish confidential information, you must notify the Company immediately at team@coherence.tv.
+
+You must not attempt to correct a serious publication or security incident silently where doing so could hinder investigation or containment.
+
+13. AI-assisted content
+
+The Application may publish content that has been drafted, translated, summarized, edited or otherwise assisted by artificial-intelligence systems.
+
+AI-generated or AI-assisted material must be reviewed by an authorized human before publication.
+
+You must:
+
+check factual claims;
+review names, dates, statistics and quotations;
+assess whether the content reflects the Company’s actual position;
+check for confidential or personal information;
+review the content for bias, harmful implications or inappropriate language;
+verify sources where appropriate; and
+obtain any required approval.
+
+You must not represent AI-generated material as verified human knowledge where it has not been appropriately reviewed.
+
+LinkedIn data obtained through the Application must not be used to train a public or general-purpose AI model, build unrelated profiles or develop an AI product outside the authorized purpose. LinkedIn maintains a specific policy governing AI uses of data accessed through its Marketing and Community Management APIs.
+
+The Company may require disclosure that AI was used where such disclosure is legally, ethically or editorially appropriate.
+
+14. Prohibited use
+
+You must not use or attempt to use the Application to:
+
+access accounts, Pages or systems without authorization;
+publish through another person’s identity;
+share your access with another person;
+obtain or expose OAuth tokens, passwords or system secrets;
+evade an approval or security control;
+scrape LinkedIn;
+collect LinkedIn member profiles, connections or private messages;
+automate spam or unsolicited communications;
+artificially inflate views, reactions, followers or engagement;
+bypass LinkedIn rate limits;
+reverse engineer the Application except where the law expressly permits it;
+introduce malware or harmful code;
+probe or test security without written authorization;
+disrupt the Application or LinkedIn;
+extract data for an unrelated purpose;
+sell, license or commercially exploit LinkedIn data;
+create advertising or behavioral profiles;
+monitor individuals;
+make high-impact decisions about individuals;
+violate intellectual-property rights;
+facilitate unlawful discrimination;
+mislead users about the source or purpose of content; or
+use the Application in any manner inconsistent with LinkedIn’s developer terms.
+
+LinkedIn APIs are subject to application-level and member-level rate limits, and attempts to circumvent those limits are prohibited.
+
+15. Security obligations
+
+You must take reasonable measures to protect the Application and your connected LinkedIn account.
+
+You must:
+
+use strong, unique passwords;
+enable multi-factor authentication where available;
+keep devices reasonably secure and updated;
+avoid accessing the Application through untrusted devices;
+not disclose authentication links or credentials;
+not store tokens or secrets in public documents or repositories;
+lock or sign out of unattended devices;
+promptly report suspected compromise; and
+cooperate with reasonable security investigations.
+
+You must immediately contact team@coherence.tv if:
+
+your LinkedIn account may have been compromised;
+your device containing Application access has been lost or stolen;
+you believe another person has used your account;
+you see an unexpected publication;
+you discover exposed credentials;
+you identify a security vulnerability; or
+you accidentally publish restricted information.
+16. Records and monitoring
+
+To protect the Application and maintain accountability, the Company may record:
+
+login and authentication events;
+publication attempts;
+approvals;
+changes to content;
+scheduled publication activity;
+publication outcomes;
+changes to permissions;
+errors;
+security events; and
+administrative actions.
+
+Monitoring will be limited to legitimate operational, security, compliance and investigation purposes and conducted in accordance with applicable privacy and employment law.
+
+The Application must not be understood as a private communications environment.
+
+17. LinkedIn as a third-party service
+
+LinkedIn is an independent third-party platform.
+
+Your use of LinkedIn remains subject to LinkedIn’s own:
+
+User Agreement;
+Privacy Policy;
+Cookie Policy;
+Professional Community Policies;
+API Terms of Use;
+Marketing API terms; and
+other applicable rules.
+
+The Company does not control LinkedIn’s systems or policies.
+
+LinkedIn may:
+
+modify its APIs;
+change permissions;
+change Page roles;
+impose rate limits;
+reject publication requests;
+require renewed authorization;
+suspend an account or application;
+restrict content;
+discontinue features; or
+change the availability of its services.
+
+LinkedIn expressly reserves the right to change, suspend or discontinue its services or limit feature availability.
+
+The Company is not responsible for LinkedIn’s independent decisions, outages, policy enforcement or technical failures.
+
+18. Availability and changes
+
+The Application is provided for internal convenience and operational support.
+
+We do not guarantee that it will:
+
+always be available;
+operate without errors;
+publish at an exact scheduled time;
+support every content format;
+remain compatible with all LinkedIn features;
+preserve every draft indefinitely; or
+be free from interruptions caused by maintenance or third parties.
+
+We may:
+
+update the Application;
+modify its functions;
+introduce additional approval requirements;
+suspend specific features;
+restrict access;
+change integrations;
+remove stored drafts;
+migrate data; or
+discontinue the Application.
+
+Where reasonably practical, we will notify affected Users of material changes.
+
+The Application must not be treated as the sole permanent archive of important content.
+
+19. Failed, delayed or incorrect publication
+
+Publication may fail or be delayed because of:
+
+expired or revoked authorization;
+insufficient LinkedIn Page permissions;
+incorrect content formatting;
+LinkedIn API limits;
+LinkedIn outages;
+unsupported media;
+scheduled-maintenance work;
+connectivity problems;
+Application errors; or
+LinkedIn policy enforcement.
+
+Users should confirm whether important posts were successfully published.
+
+The Company may not be able to retrieve, correct or remove content where LinkedIn’s systems do not permit it.
+
+Where a post contains a material error, confidential information or unlawful content, you must promptly notify the Company and assist with correction or removal.
+
+20. Suspension and termination of access
+
+The Company may suspend, restrict or terminate access where:
+
+access is no longer required;
+a User leaves the Company or changes roles;
+authorization has expired;
+the User breaches these Terms;
+the User breaches an internal policy;
+credentials may be compromised;
+continued access creates a security or legal risk;
+LinkedIn requires or causes the suspension;
+the Application is being misused; or
+the Company discontinues the Application.
+
+Access may be suspended immediately where necessary to protect the Company, its Page, its systems, LinkedIn or another person.
+
+When access ends, you must:
+
+stop using the Application;
+stop using any connected credentials or tokens;
+return or delete Company information where required;
+preserve records where instructed; and
+continue to comply with confidentiality and intellectual-property obligations.
+
+Provisions concerning confidentiality, intellectual property, liability, disputes and other matters that logically continue after termination will survive.
+
+21. Reporting problems and violations
+
+You should report:
+
+suspected security incidents;
+unauthorized access;
+unlawful or inappropriate content;
+infringement claims;
+privacy concerns;
+accidental disclosures;
+publishing errors;
+breaches of these Terms; and
+suspected misuse of the Application.
+
+Reports should be sent promptly to: team@coherence.tv
+
+Reports should include enough information for the Company to understand and investigate the concern, without unnecessarily reproducing sensitive information.
+
+22. Disclaimers
+
+To the extent permitted by applicable law, the Application is provided on an “as available” basis.
+
+The Company does not warrant that:
+
+the Application will be uninterrupted or error-free;
+every scheduled post will publish at the intended time;
+LinkedIn will accept or display submitted content;
+all technical issues will be resolved immediately;
+content produced with AI will be accurate; or
+the Application will remain compatible with future LinkedIn changes.
+
+Nothing in these Terms excludes rights or warranties that cannot legally be excluded.
+
+23. Responsibility and liability
+
+Each User is responsible for complying with these Terms, their assigned authority and applicable internal policies.
+
+To the extent permitted by law, The Gathering LDA will not be responsible to a User for indirect or consequential losses arising solely from:
+
+LinkedIn outages;
+LinkedIn API changes;
+rejected or delayed publication;
+content removed by LinkedIn;
+loss of an unpublished draft;
+the User’s failure to follow approval procedures;
+inaccurate content approved by the User;
+unauthorized use caused by the User sharing or failing to protect credentials; or
+use of the Application outside its authorized purpose.
+
+Nothing in these Terms limits liability where doing so would be unlawful, including liability arising from fraud, intentional misconduct or any other matter that cannot be excluded under applicable law.
+
+These Terms do not reduce any statutory rights that an employee, contractor or other User may have under Portuguese or European law.
+
+24. Indemnity for deliberate or unauthorized misuse
+
+To the extent permitted by law and subject to any applicable employment or services agreement, a User may be responsible for losses caused by their deliberate, fraudulent or clearly unauthorized use of the Application.
+
+This may include deliberate:
+
+publication without authority;
+infringement of third-party rights;
+disclosure of confidential information;
+circumvention of access controls;
+unlawful processing of personal data;
+impersonation;
+introduction of malicious code; or
+use of the Application for a personal commercial purpose.
+
+This section does not apply to ordinary mistakes, good-faith actions within assigned duties or circumstances where responsibility rests with the Company’s systems or instructions.
+
+25. Changes to these Terms
+
+We may update these Terms where:
+
+the Application changes;
+our internal processes change;
+LinkedIn changes its APIs or policies;
+applicable law changes;
+security requirements change; or
+the Application is made available to a different group of Users.
+
+The current version will be published on our website and will state the date it was last updated.
+
+Where changes materially affect authorized Users, we will provide reasonable notice through an internal communication, the Application or another appropriate channel.
+
+Continued use after the effective date of updated Terms constitutes acceptance, except where applicable law requires a different form of notice or agreement.
+
+26. Severability
+
+If a provision of these Terms is found to be invalid, unlawful or unenforceable, the remaining provisions will continue in effect.
+
+The affected provision will be interpreted or modified only to the extent necessary to make it valid and enforceable while preserving its intended purpose as far as possible.
+
+27. No waiver
+
+If the Company does not enforce a provision immediately, that does not waive its right to enforce the provision later.
+
+A waiver is effective only if made expressly by an authorized representative of The Gathering LDA.
+
+28. Governing law and jurisdiction
+
+These Terms are governed by the laws of Portugal, subject to any mandatory rights or protections that apply under European Union or other applicable law.
+
+Any dispute relating to these Terms or the Application will be submitted to the competent courts of Portugal, unless applicable law requires another forum.
+
+Before commencing formal proceedings, the parties should make a reasonable effort to resolve the issue through good-faith discussion.
+
+29. Contact
+
+Questions about these Terms or the Application may be sent to:
+
+The Gathering LDA
+Trading as The Coherence Company
+
+Casal das Bombarreiras, Rua das Quintas
+Outeiro da Zibreira, Dois Portos
+Torres Vedras
+2565-189
+Portugal
+
+NIPC/NIF: 518048969
+VAT number: PT518048969
+Telephone: +351 916 676 834
+Email: team@coherence.tv
+
+THE COHERENCE COMPANY
+AI-powered collaboration infrastructure for collective sensemaking, coherent gatherings & coordinated action.
+EXPLORE
+About
+Vision
+Coherence Conversations
+Who For
+Join Us
+GET IN TOUCH
+Start a Conversation
+LinkedIn
+LEGAL
+Privacy & Consent
+Terms of Use
+© 2026 The Coherence Company · Early-stage. Building in public.
+coherence.tv

@@ -1,0 +1,78 @@
+{
+  "home": {
+    "old": "/index.html",
+    "new": "/"
+  },
+  "vision": {
+    "old": "/vision.html",
+    "new": "/vision/"
+  },
+  "conversations": {
+    "old": "/conversations.html",
+    "new": "/conversations/"
+  },
+  "who-for": {
+    "old": "/who-for.html",
+    "new": "/who-for/"
+  },
+  "who-for-events": {
+    "old": "/who-for-events.html",
+    "new": "/who-for-events/"
+  },
+  "who-for-companies": {
+    "old": "/who-for-companies.html",
+    "new": "/who-for-companies/"
+  },
+  "who-for-networks": {
+    "old": "/who-for-networks.html",
+    "new": "/who-for-networks/"
+  },
+  "who-for-civic": {
+    "old": "/who-for-civic.html",
+    "new": "/who-for-civic/"
+  },
+  "iris": {
+    "old": "/iris.html",
+    "new": "/iris/"
+  },
+  "coherenceconversations": {
+    "old": "/coherenceconversations.html",
+    "new": "/coherenceconversations/"
+  },
+  "join": {
+    "old": "/join.html",
+    "new": "/join/"
+  },
+  "start": {
+    "old": "/start.html",
+    "new": "/start/"
+  },
+  "about": {
+    "old": "/about.html",
+    "new": "/about/"
+  },
+  "coherence-journey": {
+    "old": "/coherence-journey.html",
+    "new": "/coherence-journey/"
+  },
+  "closedbeta2026": {
+    "old": "/closedbeta2026.html",
+    "new": "/closedbeta2026/"
+  },
+  "privacy": {
+    "old": "/privacy.html",
+    "new": "/privacy/"
+  },
+  "terms": {
+    "old": "/terms.html",
+    "new": "/terms/"
+  },
+  "networks": {
+    "old": "/networks",
+    "new": "/networks/"
+  },
+  "journey-article": {
+    "old": "/journey-article",
+    "new": "/journey-article/"
+  }
+}

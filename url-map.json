@@ -1,0 +1,30 @@
+{
+  "$description": "Every address the old coherence.tv answered, and where it goes now. `forward`: old addresses that answer with a forwarding page (or are served by GitHub Pages from the new directory page). `retired`: files that were public only because the old site published the whole repository; they are not part of the new build.",
+  "forward": [
+    {"from": ["/index.html"], "to": "/"},
+    {"from": ["/about.html", "/about"], "to": "/about/"},
+    {"from": ["/vision.html", "/vision"], "to": "/vision/"},
+    {"from": ["/coherence-journey.html", "/coherence-journey"], "to": "/coherence-journey/"},
+    {"from": ["/conversations.html", "/conversations"], "to": "/conversations/"},
+    {"from": ["/coherenceconversations.html", "/coherenceconversations"], "to": "/coherenceconversations/"},
+    {"from": ["/iris.html", "/iris"], "to": "/iris/"},
+    {"from": ["/closedbeta2026.html", "/closedbeta2026"], "to": "/closedbeta2026/"},
+    {"from": ["/who-for.html", "/who-for"], "to": "/who-for/"},
+    {"from": ["/who-for-events.html", "/who-for-events"], "to": "/who-for-events/"},
+    {"from": ["/who-for-companies.html", "/who-for-companies"], "to": "/who-for-companies/"},
+    {"from": ["/who-for-networks.html", "/who-for-networks"], "to": "/who-for-networks/"},
+    {"from": ["/who-for-civic.html", "/who-for-civic"], "to": "/who-for-civic/"},
+    {"from": ["/join.html", "/join"], "to": "/join/"},
+    {"from": ["/start.html", "/start"], "to": "/start/"},
+    {"from": ["/privacy.html", "/privacy"], "to": "/privacy/"},
+    {"from": ["/terms.html", "/terms"], "to": "/terms/"},
+    {"from": ["/networks.html", "/networks"], "to": "/networks/"},
+    {"from": ["/journey-article.html", "/journey-article"], "to": "/journey-article/"},
+    {"from": ["/what-we-do.html", "/what-we-do"], "to": "/", "note": "The old page rendered the home page (what-we-do was not in the app's page table)."},
+    {"from": ["/The Coherence Company-print.html"], "to": "/", "note": "Broken auto-print page (loaded files that no longer exist)."}
+  ],
+  "retired": [
+    "/README.md, /SKILL.md, /colors_and_type.css, /web_view.sh, /site/*, /preview/*, /ui_kits/*, /social-previews/*, /market-segments/*, /_archive/*, /uploads/*",
+    "Design-system and working files that the old site published by accident. /assets/* is carried over in full."
+  ]
+}

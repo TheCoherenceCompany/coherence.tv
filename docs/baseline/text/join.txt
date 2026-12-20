@@ -1,0 +1,226 @@
+Humans & AI
+Wiser Together
+About
+Vision
+Coherence Conversations
+IRIS
+Who Is This For?
+›
+Overview
+Events
+Organizations
+Ecosystems
+Civics
+Join Us
+JOIN US
+Help us build Coherence Conversations and the collaboration infrastructure behind it.
+
+The Coherence Company is in its early stages, building its first product, developing its operating model and preparing for a planned fundraise in Autumn 2026. We are inviting aligned contributors to help build the company now.
+
+Start a Contributor Conversation
+THE MOVEMENT
+A company for AI-supported collective intelligence.
+
+We are building a company that uses AI to support human agency, collaborative intelligence, and collective sensemaking — while organizing itself through the same principles it offers to others.
+
+WHY JOIN NOW
+Early contributors can still shape what this becomes.
+
+We are at the stage where product, culture, systems, field, and market are still being formed. This is a rare window to help shape the company before the structure hardens.
+
+WHO WE ARE LOOKING FOR
+Builders, operators, sensemakers, designers, facilitators, and field-weavers.
+Product & AI builders
+
+Engineers, product thinkers, and AI practitioners who can help build the guided conversation experience, synthesis layer, and the infrastructure that turns many conversations into shared intelligence.
+
+Event & community builders
+
+Practitioners who have run real gatherings, activated communities, or designed participant journeys — and understand from experience where the connection layer breaks down.
+
+Strategic operators
+
+People who can hold multiple threads simultaneously — across market, product, organization, and field — and who are comfortable building in conditions where almost nothing is settled.
+
+Designers & storytellers
+
+Designers and communicators who can give form to genuinely new work — and understand that making it clear is the hardest design problem here.
+
+Researchers & sensemakers
+
+People drawn to the harder questions behind the product: collective intelligence, AI and human agency, trust as infrastructure, and what better coordination actually requires.
+
+Partnership & ecosystem builders
+
+Relationship holders who can open doors in the markets and communities where Coherence belongs — and who understand that this field is built through trust, not reach.
+
+BUILDING THIS WITH US
+Three products need more than two founders.
+
+Chapter 3 is the shift from research and relationship-building into a company that behaves like a fundable business: three named products, defined roles, and a team large enough that momentum no longer rests on two people.
+
+Technical co-founder or lead
+
+Our top priority right now. The person who lets our founders specialize instead of each doing a bit of everything.
+
+Product leads
+
+One for each of the three product lines, to carry a product from thesis to something people can rely on.
+
+Organizational design
+
+Audax OS development alongside Victor, on the regenerative-principles side, not a conventional HR playbook.
+
+Communications lead
+
+Someone genuinely motivated by regenerative AI and regenerative society, telling our own story publicly.
+
+See the roadmap
+HOW WE WORK · AUDAX OS
+Audax OS is our internal operating model.
+
+Audax OS helps us organize distributed, fractional, AI-native work through purpose, quests, missions, commitments, contribution tracking, learning loops, and AI-supported coordination.
+
+01
+Purpose
+02
+Quests
+03
+Missions
+04
+Commitments
+05
+Learning
+CURRENT QUESTS
+Enter through a mission, not vague enthusiasm.
+
+Our current quests are First Revenue Path, Closed Beta, and Audax OS v0.1. Together, they focus the company on revenue learning, product readiness, and the operating system needed to onboard the first 20 collaborators.
+
+Q1
+First Revenue Path
+
+Develop the first revenue path by speaking with first clients and users, shaping the sales approach, and designing the path towards first revenue.
+
+See this quest
+Q2
+Closed Beta
+
+Get the product, experience, prompts, outputs, and flows ready for external beta testing. Not perfect — ready.
+
+See this quest
+Q3
+Audax OS v0.1
+
+Create a thriving operating system for the current team, quests, mission-based collaborators, and contractors — enabling onboarding of the first 20 collaborators.
+
+See this quest
+
+These three quests are one system: talk to the market, ready the product, build the operating system. That is the current edge.
+
+QUEST 1 · OWNER: ANTONIO
+First Revenue Path
+
+Develop the first revenue path by speaking with first clients and users, shaping the sales approach, and designing the path towards first revenue. The task is not to perfect the theory — it is to get close enough to customers that we learn what they actually value, what they might pay for, and what kind of beta path can lead to revenue.
+
+Key missions
+Find potential users for beta testing
+Onboard collaborators for beta testing and potential sales
+Run beta tests with first users
+Structure feedback from first beta testers
+Develop the sales conversation and first customer pathway
+What this quest needs
+Commercial instinct and customer discovery skills
+Sales confidence and market research ability
+Enough product understanding to talk to early users
+Curious, direct, adaptive — comfortable learning in the open
+
+First revenue is not only money. It is proof that someone outside the founding field has a real enough problem, enough trust, and enough perceived value to engage. Without this quest, the company risks becoming clear in theory but vague in the market.
+
+QUEST 2 · OWNER: CHRISTINE · ~1.5 MONTHS
+Closed Beta
+
+Get the product ready for external beta. Test live settings, training flows, prompts, AI Guide outputs, and the full internal experience until it is strong enough to invite external users with confidence. Not perfect — ready.
+
+Key missions
+Test live settings, training flows, and internal experience
+Test and iterate prompts and AI Guide outputs
+Upgrade and test relevant versions, menus, forms, and flows
+Prepare consent forms and beta onboarding flow
+Refine the internal testing process before external beta
+What this quest needs
+Product testing and UX thinking
+Facilitation sensitivity and prompt iteration
+Documentation and consent awareness
+Technical coordination with the product team
+Ability to turn messy learning into a usable beta flow
+
+External beta is a trust moment. If people are going to enter meaningful conversations and allow AI Guides to support synthesis, the experience must feel coherent, respectful, and useful from the beginning. This quest protects the first impression.
+
+QUEST 3 · OWNER: VICTOR · ~1.5 MONTHS
+Audax OS v0.1
+
+Create a thriving operating system for the current team, quests, mission-based collaborators, and contractors — enabling onboarding of the first 20 collaborators. The goal is not bureaucracy. It is enough structure for people to join, understand the work, find their place, and contribute without founders repeating context by hand.
+
+Key missions
+Culture and human connection through online experiences and rituals
+Tech Team Manual
+Fundraising Roadmap
+Effective Slicing Pie implementation — process and culture
+OS Agents v0.001
+Contributor onboarding system
+Internal coordination rhythms and quest operating practices
+What this quest needs
+Organizational design and operations
+Documentation and culture design
+AI workflow design and contributor onboarding
+Governance thinking and practical discipline
+Build the minimum OS — not the beautiful one nobody uses
+
+If The Coherence Company is serious about becoming evidence of its own thesis, its internal operating system is not admin. It is product R&D, culture infrastructure, and strategic proof.
+
+OPEN INVITATION
+Which quest can you help move?
+
+We are looking for contributors who can help one of these three quests move. The best contribution is not 'I support the vision.' The best contribution is specific.
+
+Help Antonio
+
+Open first customer conversations, test the sales approach, discover what early users actually value, and help design the path to first revenue.
+
+Help Christine
+
+Test and refine the internal beta, iterate prompts and AI Guide outputs, prepare consent flows, and get the product ready for external users.
+
+Help Victor
+
+Build the operating system for contributors and quests — onboarding, coordination rhythms, Slicing Pie culture, OS Agents, and internal documentation.
+
+Start a Conversation
+SLICING PIE & FUTURE EQUITY
+How contribution is recognized at this stage.
+
+At this stage, most contribution is not salaried. We use a Slicing Pie-style contribution model to track early risk and effort so contribution can translate into future equity when the company formalizes, raises investment, or reaches the agreed conversion event.
+
+Important: This website copy is not a legal agreement. Formal contribution terms are documented separately before meaningful work begins.
+
+Ready to help us build?
+Start a Contributor Conversation
+THE COHERENCE COMPANY
+AI-powered collaboration infrastructure for collective sensemaking, coherent gatherings & coordinated action.
+EXPLORE
+About
+Vision
+Coherence Conversations
+Closed Beta
+IRIS
+Who For
+Join Us
+GET IN TOUCH
+Start a Conversation
+LinkedIn
+Newsletter
+LEGAL
+Privacy & Consent
+Terms of Use
+© 2026 The Coherence Company · Early-stage. Building in public.
+coherence.tv
