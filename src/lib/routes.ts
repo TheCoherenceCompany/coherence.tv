@@ -32,14 +32,14 @@ export const ROUTES = {
   },
   about: {
     title: "About The Coherence Company | Humans and AI, Wiser Together",
-    description: "The Coherence Company builds Coherence Conversations, AI Guides, and collaboration practices that help groups turn dialogue into shared intelligence, useful relationships, and coordinated action.",
+    description: "The Coherence Company builds Coherence Conversations, AI Guides, and collaboration practices that help groups turn dialogue into shared intelligence.",
     group: "About",
     spa: "about",
     legacy: ["/about.html"],
   },
   vision: {
     title: "Vision · The Coherence Company",
-    description: "The Coherence Company is building collaboration infrastructure for the AI age: Coherence Conversations, AI Guides, practices, and protocols that help humans and AI become wiser together.",
+    description: "The Coherence Company is building collaboration infrastructure for the AI age: Coherence Conversations, AI Guides, practices, and protocols.",
     group: "About",
     spa: "vision",
     legacy: ["/vision.html"],
@@ -53,7 +53,7 @@ export const ROUTES = {
   },
   conversations: {
     title: "Coherence Conversations · Dialogue into Sensemaking, Matchmaking and Action",
-    description: "Coherence Conversations turns guided one-to-one dialogue into shared intelligence, relevant matches, and practical next steps for events, organizations, networks, and civic ecosystems.",
+    description: "Coherence Conversations turns guided one-to-one dialogue into shared intelligence, relevant matches, and practical next steps for events and networks.",
     ogDescription: "Coherence Conversations turns guided one-to-one dialogue into shared intelligence, relevant matches, and practical next steps.",
     group: "Product",
     spa: "conversations",
@@ -68,14 +68,14 @@ export const ROUTES = {
   },
   iris: {
     title: "IRIS by The Coherence Company | Humans and AI, Wiser Together",
-    description: "IRIS by The Coherence Company is the publishing layer for Coherence Conversations — turning recorded, consented conversations into shared recordings on YouTube, LinkedIn, and beyond.",
+    description: "IRIS by The Coherence Company is the publishing layer for Coherence Conversations, turning recorded, consented conversations into shared recordings.",
     group: "Product",
     spa: "iris",
     legacy: ["/iris.html"],
   },
   closedbeta2026: {
     title: "Closed Beta · The Coherence Company",
-    description: "Host a Coherence Conversations event. An invitation to the Closed Beta, a concierge program for the first hosts. We equip you with templates and onboarding to activate your community, network, or event.",
+    description: "Host a Coherence Conversations event. An invitation to the Closed Beta, a concierge program for the first hosts, with templates and onboarding.",
     ogDescription: "Host a Coherence Conversations event. An invitation to the Closed Beta, a concierge program for the first hosts.",
     group: "Product",
     spa: "closedbeta2026",
@@ -83,7 +83,7 @@ export const ROUTES = {
   },
   "who-for": {
     title: "Who It's For | The Coherence Company",
-    description: "Coherence Conversations helps events, organizations, networks, and civic ecosystems turn dialogue into shared intelligence, relevant connections, and coordinated action.",
+    description: "Coherence Conversations helps events, organizations, networks, and civic ecosystems turn dialogue into shared intelligence and relevant connections.",
     group: "Who it's for",
     spa: "who-for",
     legacy: ["/who-for.html"],
@@ -104,7 +104,7 @@ export const ROUTES = {
   },
   "who-for-networks": {
     title: "Ecosystems & Communities · The Coherence Company",
-    description: "Activate members before gatherings, programs, and community moments.",
+    description: "Activate members before gatherings, programs, and community moments. Coherence Conversations Event helps networks reveal member interests, needs, and offers.",
     group: "Who it's for",
     spa: "who-for-networks",
     legacy: ["/who-for-networks.html"],

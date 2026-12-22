@@ -5,6 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { site } from './src/site.config.ts';
 import { ROUTES, href } from './src/lib/routes.ts';
+import { makeLastmod } from './scripts/lastmod.mjs';
+import { execFileSync } from 'node:child_process';
 
 // Static output, one folder per page (/about/ -> about/index.html), every internal URL ends in a
 // slash. GitHub Pages serves about/index.html at /about/ and redirects /about to it.
@@ -64,6 +66,23 @@ function oldCss() {
   };
 }
 
+// <lastmod> for the sitemap (scripts/lastmod.mjs). Every page is rendered from shared code
+// (src/react, routes.ts), so the shared source files date every page the same. A page's own date
+// is instead the last git commit of the old stand-alone file it was migrated from (about.html,
+// ...), which is when its text last changed; those files stay in the repo as the history.
+// PAGE_UPDATED lists pages edited since the migration (the head text changed, 2026-12-22).
+const PAGE_UPDATED = Object.fromEntries(['about', 'vision', 'conversations', 'iris', 'closedbeta2026', 'who-for', 'who-for-networks'].map((k) => [k, '2026-12-22T00:00:00.000Z']));
+const gitDate = (file) => {
+  try { return execFileSync('git', ['log', '-1', '--format=%cI', '--', file], { cwd: import.meta.dirname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined; }
+  catch { return undefined; }
+};
+const overrides = Object.fromEntries(Object.entries(ROUTES).flatMap(([k, r]) => {
+  const old = /** @type {any} */ (r).legacy.find((l) => l.endsWith('.html'));
+  const date = PAGE_UPDATED[k] || (old && fs.existsSync(new URL('.' + old, import.meta.url)) ? gitDate(old.slice(1)) : undefined);
+  return date ? [[href(/** @type {any} */ (k)), date]] : [];
+}));
+const lastmod = makeLastmod(import.meta.dirname, { overrides });
+
 const noindex = new Set(Object.entries(ROUTES).filter(([, r]) => /** @type {any} */ (r).noindex).map(([k]) => new URL(href(/** @type {any} */ (k)), site.url).href));
 
 export default defineConfig({
@@ -72,7 +91,13 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   integrations: [
-    sitemap({ filter: (url) => !noindex.has(url) }),
+    sitemap({
+      filter: (url) => !noindex.has(url),
+      serialize(item) {
+        const date = lastmod(new URL(item.url).pathname);
+        return date ? { ...item, lastmod: date } : item;
+      },
+    }),
     legacyForwarders(),
   ],
   vite: { plugins: [oldCss()] },
