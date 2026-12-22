@@ -13,7 +13,7 @@
 - `journey-article`: 2.5 MB HTML became 104 KB plus 7 image files and 6 font files (they were base64 inside the page; content unchanged).
 - Share card: `assets/social/og-default.png` did not exist (every page declared it and it returned 404). I made a 1200×630 one from the existing `social-previews/linkedin-1-gradient.html`. **Replace it if you want a designed card.**
 - URLs: all 40 old addresses are answered (`url-map.json`, checked by `scripts/check-url-map.mjs`): each `/x.html` is a flat forwarding file (meta refresh, noindex, canonical to the new page); `/x` is served by GitHub Pages from `/x/` (301 to the slashed form). `/what-we-do.html` and the broken `/The Coherence Company-print.html` forward to `/`. `/index.html` forwards to `/`.
-- CI: `.github/workflows/quality.yml` (pull requests, calls `astro-quality.yml@v1`) and `deploy.yml` (calls `astro-deploy.yml@v1`, **`workflow_dispatch` only**, so a push to main cannot deploy).
+- CI: `.github/workflows/quality.yml` (pull requests, calls `astro-quality.yml@v1.1`) and `deploy.yml` (calls `astro-deploy.yml@v1.1`; runs on every push to main and by hand).
 - Hosting note: `docs/hosting-note.md`.
 
 ## Parity (live site as baseline, 1440 and 390 wide, reduced motion)

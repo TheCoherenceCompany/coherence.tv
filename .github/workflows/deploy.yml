@@ -1,12 +1,11 @@
-# Build once and publish only dist/ to GitHub Pages. MANUAL ONLY, on purpose: coherence.tv is
-# still published from the old files on `main` (Pages source "Deploy from a branch"), and a push
-# to main must not change that. To go live (docs/astro-migration-status.md):
-#   1. gh api -X PUT repos/TheCoherenceCompany/coherence.tv/pages -f build_type=workflow
-#   2. gh workflow run deploy.yml
-# Rollback: gh api -X PUT repos/TheCoherenceCompany/coherence.tv/pages -f build_type=legacy -f 'source[branch]=main' -f 'source[path]=/'
+# Build once and publish only dist/ to GitHub Pages. coherence.tv has been served from this workflow
+# (Pages source "GitHub Actions") since 2026-12-20, so every push to main deploys; it can also be
+# started by hand. Rollback to the old files on main: see docs/astro-migration-status.md.
 name: Deploy
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
