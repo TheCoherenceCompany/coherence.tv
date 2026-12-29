@@ -72,6 +72,7 @@ function oldCss() {
 // ...), which is when its text last changed; those files stay in the repo as the history.
 // PAGE_UPDATED lists pages edited since the migration (the head text changed, 2026-12-22).
 const PAGE_UPDATED = Object.fromEntries(['about', 'vision', 'conversations', 'iris', 'closedbeta2026', 'who-for', 'who-for-networks'].map((k) => [k, '2026-12-22T00:00:00.000Z']));
+for (const k of ['start', 'networks']) PAGE_UPDATED[k] = '2026-12-29T00:00:00.000Z'; // form replaced by an email link
 const gitDate = (file) => {
   try { return execFileSync('git', ['log', '-1', '--format=%cI', '--', file], { cwd: import.meta.dirname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined; }
   catch { return undefined; }

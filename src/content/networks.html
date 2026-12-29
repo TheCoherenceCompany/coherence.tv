@@ -332,34 +332,25 @@
             </button>
           </div>
         </div>
-        <div class="contact-form" id="contact-form">
-          <!-- PLACEHOLDER: this form is not connected to anything yet. Wire it to the site's form handler before the page is linked. -->
-          <form action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('contact-form').classList.add('sent');">
-            <div class="field">
-              <label for="cf-interest">I'd like to</label>
-              <select id="cf-interest" name="interest">
-                <option>Book the workshop</option>
-                <option>Take part in a Coherence Conversation</option>
-                <option>Ask a question first</option>
-              </select>
-            </div>
-            <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" required autocomplete="name"></div>
-            <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
-            <div class="field"><label for="cf-network">Your network or organization</label><input id="cf-network" name="network" autocomplete="organization"></div>
-            <div class="field"><label for="cf-message">Tell us about your network</label><textarea id="cf-message" name="message" rows="4" placeholder="Who are your members, and what do you want them to do together?"></textarea></div>
-            <button type="submit" class="btn btn-primary btn-lg">Send <span class="arrow" aria-hidden="true">→</span></button>
-          </form>
+        <div class="contact-mail">
+          <!-- No form here: the site has no backend to receive one. The choice on the left is written into the email link. -->
+          <p>Write to <strong>team@coherence.tv</strong> to book the workshop, take part in a conversation, or ask a question first.</p>
+          <p>Useful to include: your name, your network or organization, who your members are, and what you want them to do together.</p>
+          <p>The button opens an email with these points and your choice. If it does not open, copy the address into your own mail.</p>
+          <a class="btn btn-primary btn-lg" id="contact-mail-link" href="mailto:team@coherence.tv?subject=Coherence%20for%20our%20network&amp;body=I%27d%20like%20to%3A%20Book%20the%20workshop%0D%0A%0D%0AMy%20name%3A%0D%0A%0D%0AMy%20network%20or%20organization%3A%0D%0A%0D%0AWho%20our%20members%20are%2C%20and%20what%20we%20want%20them%20to%20do%20together%3A">Write an email <span class="arrow" aria-hidden="true">→</span></a>
           <script>
             (function () {
-              var sel = document.getElementById('cf-interest');
+              var link = document.getElementById('contact-mail-link');
+              var href = link.getAttribute('href');
+              var first = encodeURIComponent('Book the workshop');
               var opts = document.querySelectorAll('.contact-option');
-              function mark(v) { opts.forEach(function (o) { o.setAttribute('aria-pressed', o.dataset.choice === v ? 'true' : 'false'); }); }
-              opts.forEach(function (o) { o.addEventListener('click', function () { sel.value = o.dataset.choice; mark(sel.value); document.getElementById('cf-name').focus({ preventScroll: true }); }); });
-              sel.addEventListener('change', function () { mark(sel.value); });
-              document.querySelectorAll('a[data-choice]').forEach(function (a) { a.addEventListener('click', function () { sel.value = a.dataset.choice; mark(sel.value); }); });
+              function choose(v) {
+                opts.forEach(function (o) { o.setAttribute('aria-pressed', o.dataset.choice === v ? 'true' : 'false'); });
+                link.setAttribute('href', href.replace(first, encodeURIComponent(v)));
+              }
+              document.querySelectorAll('[data-choice]').forEach(function (el) { el.addEventListener('click', function () { choose(el.dataset.choice); }); });
             })();
           </script>
-          <div class="form-done" role="status"><strong>Thank you.</strong> We will reply within a few days to set a time.</div>
         </div>
       </div>
     </div>

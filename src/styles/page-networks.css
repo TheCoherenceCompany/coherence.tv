@@ -109,12 +109,9 @@
     .contact-option { border: 1px solid var(--border-1); border-radius: 14px; padding: 22px 24px; background: #fff; }
     .contact-option .opt-title { display: block; font-size: 17px; font-weight: 500; color: var(--ink-900); margin: 0 0 6px; }
     .contact-option .opt-body { display: block; font-size: 15px; line-height: 1.55; color: var(--ink-600); margin: 0; }
-    .contact-form { border: 1px solid var(--border-1); border-radius: 18px; padding: 36px; background: #fff; }
-    .contact-form .field input, .contact-form .field textarea, .contact-form .field select { width: 100%; }
-    .contact-form .btn { margin-top: 8px; }
-    .form-done { display: none; padding: 22px 24px; border-radius: 14px; background: var(--teal-050); border: 1px solid var(--teal-200); color: var(--ink-800); font-size: 16px; line-height: 1.55; }
-    .contact-form.sent form { display: none; }
-    .contact-form.sent .form-done { display: block; }
+    .contact-mail { border: 1px solid var(--border-1); border-radius: 18px; padding: 36px; background: #fff; }
+    .contact-mail p { font-size: 16px; line-height: 1.6; color: var(--ink-700); margin: 0 0 16px; }
+    .contact-mail .btn { margin-top: 8px; }
 
     /* Footer layout (four columns on the main site) */
     .footer-inner { grid-template-columns: 1.5fr 1fr 1fr 1fr; }
@@ -143,7 +140,7 @@
       .how h3 { font-size: 28px; }
       .pkg-name { font-size: 30px; }
       .container, .container-narrow { padding: 0 20px; }
-      .contact-form, .workshop-box { padding: 26px 22px; }
+      .contact-mail, .workshop-box { padding: 26px 22px; }
       .footer-bottom { flex-direction: column; gap: 8px; align-items: flex-start; }
       .calli { display: none; }
       .journey-num { margin-bottom: 14px; }

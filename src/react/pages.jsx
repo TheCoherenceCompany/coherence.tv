@@ -2156,9 +2156,22 @@ const PageJoin = () => (
 /* ====================================================================
    6. START A CONVERSATION
    ==================================================================== */
+/* The page used to show a form that sent nothing. The site has no backend, so it asks for an
+   email instead; the points below are what the form asked. */
+const START_EMAIL = "team@coherence.tv";
+const START_MAILTO = `mailto:${START_EMAIL}?subject=${encodeURIComponent("Start a conversation")}&body=${encodeURIComponent([
+  "What brings me here:",
+  "My name:",
+  "Organization and role:",
+  "The context, and who I am bringing together:",
+  "What currently feels hard, and what success would look like:",
+  "When this is happening:",
+  "The support I am looking for:",
+].join("\r\n\r\n"))}`;
+
 const PageStart = () => {
-  /* Static markup in its first state; src/scripts/site.ts handles the pathway choice and the
-     "Thank you" swap (data-start-*), as the old React state did. */
+  /* Static markup in its first state; src/scripts/site.ts handles the pathway choice and
+     writes it into the email link (data-start-mail). */
 
   const pathways = [
     "I want to pilot Coherence Conversations Event",
@@ -2218,24 +2231,14 @@ const PageStart = () => {
           eyebrow="Tell us what you're trying to coordinate"
           title="What are you <em>trying to make possible?</em>"
         />
-          <form className="conv-form" data-start-form>
-            <div className="field"><label>Your name</label><input required placeholder="How should we address you?" /></div>
-            <div className="field"><label>Email</label><input type="email" required placeholder="you@somewhere.org" /></div>
-            <div className="field"><label>Organization</label><input placeholder="If relevant" /></div>
-            <div className="field"><label>Role</label><input placeholder="Your role in this work" /></div>
-            <div className="field"><label>Pathway</label><input value="" readOnly data-start-pathway placeholder="Select a path above, or describe below" /></div>
-            <div className="field"><label>What is the context? Who are you bringing together?</label><textarea rows="3" /></div>
-            <div className="field"><label>What currently feels hard? What would success look like?</label><textarea rows="3" /></div>
-            <div className="field"><label>When is this happening?</label><input placeholder="Rough timeframe" /></div>
-            <div className="field"><label>What kind of support are you looking for?</label><textarea rows="2" /></div>
-            <div className="conv-form-actions">
-              <button type="submit" className="btn btn-primary btn-lg">Send <Icon name="arrow-right" /></button>
+          <div className="conv-form">
+            <p className="section-dek" style={{ marginBottom: 20 }}>Write to <strong>{START_EMAIL}</strong> and say in a few lines what you are trying to coordinate.</p>
+            <p className="section-dek" style={{ marginBottom: 20 }}>Useful to include: your name, organization and role, who you are bringing together, what currently feels hard, what success would look like, when it is happening, and what kind of support you are looking for.</p>
+            <p className="section-dek" style={{ marginBottom: 20 }}>The button opens an email with these points and the path you chose above. If it does not open, copy the address into your own mail.</p>
+            <div className="conv-form-actions" style={{ flexWrap: "wrap" }}>
+              <a className="btn btn-primary btn-lg" href={START_MAILTO} data-start-mail>Write an email <Icon name="arrow-right" /></a>
               <a className="btn btn-ghost btn-lg" href="https://www.linkedin.com/company/the-coherence-company/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
             </div>
-          </form>
-          <div className="invite-note" style={{ marginTop: 32 }} data-start-done hidden>
-            <div className="invite-note-icon"><Icon name="check" /></div>
-            <p><strong>Thank you.</strong> We'll review your context and reply with the most relevant next conversation within a few days.</p>
           </div>
       </Section>
 

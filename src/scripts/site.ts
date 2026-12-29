@@ -1,6 +1,6 @@
 /* Behaviour the old React app kept in state, as plain DOM code. The pages are complete HTML
    without it: this only adds the nav border on scroll, the tab and track selection, and the
-   "Start a conversation" form steps. No framework ships to the browser. */
+   "Start a conversation" path choice. No framework ships to the browser. */
 
 // Nav: a border once the page has scrolled (was React state `scrolled`).
 const nav = document.querySelector('#root .nav');
@@ -40,10 +40,12 @@ document.querySelectorAll<HTMLElement>('[data-persona]').forEach((root) => {
   }));
 });
 
-// Start a conversation: choose a path, then "send" shows the thank-you note.
+// Start a conversation: the chosen path is written into the first line of the email link.
 const startPaths = document.querySelector<HTMLElement>('[data-start-paths]');
 if (startPaths) {
-  const input = document.querySelector<HTMLInputElement>('[data-start-pathway]');
+  const mail = document.querySelector<HTMLAnchorElement>('[data-start-mail]');
+  const mailHref = mail?.getAttribute('href') ?? '';
+  const firstLine = encodeURIComponent('What brings me here:');
   const cards = [...startPaths.querySelectorAll<HTMLElement>('.routing-card')];
   cards.forEach((card) => card.addEventListener('click', () => {
     cards.forEach((c) => {
@@ -54,13 +56,6 @@ if (startPaths) {
       c.querySelector<HTMLElement>('[data-off]')!.hidden = on;
       c.querySelector<HTMLElement>('[data-on]')!.hidden = !on;
     });
-    if (input) input.value = card.dataset.path ?? '';
+    mail?.setAttribute('href', mailHref.replace(firstLine, firstLine + encodeURIComponent(` ${card.dataset.path ?? ''}`)));
   }));
-  const form = document.querySelector<HTMLFormElement>('[data-start-form]');
-  const done = document.querySelector<HTMLElement>('[data-start-done]');
-  form?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    form.hidden = true;
-    if (done) done.hidden = false;
-  });
 }

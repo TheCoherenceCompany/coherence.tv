@@ -4,7 +4,7 @@
 /* The old <iconify-icon> custom element drew itself 1em square; ours is plain markup. */
 iconify-icon { display: inline-block; width: 1em; height: 1em; }
 
-/* `hidden` must win over the display rules below it (persona panels, the start-page swaps). */
-.persona-panel[hidden], .routing-a [hidden], [data-start-form][hidden], [data-start-done][hidden] { display: none !important; }
+/* `hidden` must win over the display rules below it (persona panels, the start-page choice). */
+.persona-panel[hidden], .routing-a [hidden] { display: none !important; }
 /* The two Choose/Selected variants sit where the old single text node sat. */
 .routing-a > span { display: contents; }

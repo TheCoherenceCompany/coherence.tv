@@ -52,7 +52,7 @@ Checks: `astro check` 0 errors, 0 warnings; shared site checker 0 errors, 0 warn
 
 ## Open problems and decisions for Victor
 
-1. **Forms send nothing.** The Start page form and the form on `networks` only show "Thank you ... we will reply within a few days" in the browser; no data goes anywhere. Ported unchanged, because changing it is a content decision. Either wire them to a service or replace the form with the email address.
+1. **Forms send nothing.** *Replaced on 2026-12-29 by an email link to team@coherence.tv on both pages; what follows is the state before.* The Start page form and the form on `networks` only show "Thank you ... we will reply within a few days" in the browser; no data goes anywhere. Ported unchanged, because changing it is a content decision. Either wire them to a service or replace the form with the email address.
 2. **Stale or unverifiable claims, left as they were:**
    - `join`: "preparing for a planned fundraise in Autumn 2026" (it is December 2026).
    - `join`: the quests list "Closed Beta" as work still to prepare ("Quest 2 ... ready for external beta") while the home page says "Live · Closed Beta" and the site has a Closed Beta page. Quest owners named by first name.
